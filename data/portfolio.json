@@ -1,0 +1,2067 @@
+{
+ "person": {
+  "name": "Faruk Ajanović",
+  "title": "BIM Lead · Digital Delivery Specialist",
+  "base": "Doha, Qatar",
+  "open": "Open to BIM Lead roles in Qatar and the UAE",
+  "line": "Architect by training. Coordinator by choice. Buildable by design.",
+  "photo": "assets/img/faruk-ajanovic.webp",
+  "cv": "assets/cv/Faruk-Ajanovic-CV.pdf",
+  "stats": [
+   [
+    "~7",
+    "years in AEC delivery"
+   ],
+   [
+    "16",
+    "projects in 5 countries"
+   ],
+   [
+    "106",
+    "federated models on one project"
+   ],
+   [
+    "50+",
+    "Dynamo tools built"
+   ]
+  ]
+ },
+ "tiles": [
+  {
+   "id": "projects",
+   "label": "Projects",
+   "preview": "16 projects · Qatar, UAE, KSA, Poland, Bosnia",
+   "cover": "uqda-1"
+  },
+  {
+   "id": "tools",
+   "label": "BIM Tools & Automation",
+   "preview": "9 tools · 3 free downloads · Revit, Navisworks, Dynamo",
+   "cover": "assets/img/clashreport-excel-summary.webp",
+   "coverIsFile": true
+  },
+  {
+   "id": "approach",
+   "label": "How I work",
+   "preview": "ISO 19650 · clash detection · federation · 4D/5D",
+   "cover": "ssdl-1"
+  },
+  {
+   "id": "experience",
+   "label": "Experience",
+   "preview": "4 roles · 2019 – present · Focus Design Partners now",
+   "cover": "karaana-1"
+  },
+  {
+   "id": "about",
+   "label": "About me",
+   "preview": "M.Arch architect who moved into BIM on purpose",
+   "cover": "khalifa-1"
+  },
+  {
+   "id": "contact",
+   "label": "Contact / CV",
+   "preview": "+974 5180 9879 · email · LinkedIn · CV",
+   "cover": "ose-1"
+  }
+ ],
+ "projectGroups": {
+  "bim": "BIM coordination",
+  "design": "Design"
+ },
+ "tabs": {
+  "overview": "Overview",
+  "ext": "Exterior",
+  "int": "Interiors",
+  "site": "Site",
+  "dwg": "Drawings"
+ },
+ "projects": [
+  {
+   "id": "uqda",
+   "title": "Al Uqda Equestrian Complex, Phase 4",
+   "group": "bim",
+   "role": "BIM Lead, Architecture & Structure",
+   "location": "Al Uqda, Qatar",
+   "country": "Qatar",
+   "year": "2025 – present",
+   "scale": "18 buildings · 106 federated models",
+   "cover": "uqda-1",
+   "images": [
+    {
+     "src": "uqda-1",
+     "tab": "ext",
+     "size": [
+      800,
+      533
+     ],
+     "alt": "Al Uqda Equestrian Complex, Phase 4: exterior view 1"
+    },
+    {
+     "src": "uqda-2",
+     "tab": "ext",
+     "size": [
+      800,
+      533
+     ],
+     "alt": "Al Uqda Equestrian Complex, Phase 4: exterior view 2"
+    },
+    {
+     "src": "uqda-3",
+     "tab": "ext",
+     "size": [
+      800,
+      533
+     ],
+     "alt": "Al Uqda Equestrian Complex, Phase 4: exterior view 3"
+    }
+   ],
+   "meta": [
+    [
+     "Location",
+     "Al Uqda, Qatar"
+    ],
+    [
+     "Role",
+     "BIM Lead, Architecture & Structure"
+    ],
+    [
+     "Company",
+     "Focus Design Partners"
+    ],
+    [
+     "Project team",
+     "PWA (client) · Tadmur Contracting (contractor) · CEG International"
+    ],
+    [
+     "Scale",
+     "~1,000,000 m² site · ~12,000 m² built-up · ~132,000 m² hardscape · ~88,000 m² landscape · 2.4 km racetrack"
+    ],
+    [
+     "Model",
+     "18 buildings · 106 federated models · LOD 200 → LOD 300"
+    ],
+    [
+     "Value",
+     "~QAR 150m+"
+    ],
+    [
+     "Year",
+     "2025 – present"
+    ],
+    [
+     "Software",
+     "Revit, Dynamo, Navisworks Manage, BIM 360 / ACC, AutoCAD"
+    ]
+   ],
+   "desc": "Phase 4 expands one of Qatar's leading equestrian venues: a new grandstand and spectator precinct, a repurposed existing grandstand, a 2.4 km racetrack with a new straight, inner warm-up tracks, an underground service tunnel and a full race-day precinct (stables, parade rings, saddling, sampling and broadcast facilities), coordinated through a fully federated BIM model issued in stages.",
+   "bullets": [
+    "Lead BIM for architecture and structure across 8 stable blocks, new and upgraded grandstands, broadcast, saddling, sampling, substation and support buildings, working alongside dedicated MEP and civil coordinators.",
+    "Prepare the MIDP and TIDPs, set up models on shared coordinates and project parameters, run cross-discipline checks and clash reporting, and prepare deliverables for each submission.",
+    "4 buildings approved Code A and the rest Code B, with no rejections.",
+    "Built Dynamo tools that cut parameter setup time by ~60% per building across 8 discipline models, and that generate the site as layered floors so soil layers and levels are visible in the model.",
+    "Deliver 4D sequencing linking the construction programme to the federated model, plus 5D quantity reports."
+   ]
+  },
+  {
+   "id": "karaana",
+   "title": "Al Karaana Camel Race Track",
+   "group": "bim",
+   "role": "BIM Coordinator",
+   "location": "Al-Rayyan, Qatar",
+   "country": "Qatar",
+   "year": "2025 – present",
+   "scale": "~14.6 million m² site · 33 buildings",
+   "cover": "karaana-1",
+   "images": [
+    {
+     "src": "karaana-1",
+     "tab": "ext",
+     "size": [
+      800,
+      533
+     ],
+     "alt": "Al Karaana Camel Race Track: exterior view 1"
+    },
+    {
+     "src": "karaana-3",
+     "tab": "ext",
+     "size": [
+      800,
+      533
+     ],
+     "alt": "Al Karaana Camel Race Track: exterior view 2"
+    },
+    {
+     "src": "karaana-2",
+     "tab": "site",
+     "size": [
+      800,
+      533
+     ],
+     "alt": "Al Karaana Camel Race Track: site view 3"
+    },
+    {
+     "src": "karaana-4",
+     "tab": "site",
+     "size": [
+      800,
+      533
+     ],
+     "alt": "Al Karaana Camel Race Track: site view 4"
+    },
+    {
+     "src": "karaana-5",
+     "tab": "int",
+     "size": [
+      800,
+      533
+     ],
+     "alt": "Al Karaana Camel Race Track: interior view 5"
+    },
+    {
+     "src": "karaana-6",
+     "tab": "int",
+     "size": [
+      800,
+      533
+     ],
+     "alt": "Al Karaana Camel Race Track: interior view 6"
+    },
+    {
+     "src": "karaana-7",
+     "tab": "int",
+     "size": [
+      800,
+      533
+     ],
+     "alt": "Al Karaana Camel Race Track: interior view 7"
+    }
+   ],
+   "meta": [
+    [
+     "Location",
+     "Al-Rayyan, Qatar"
+    ],
+    [
+     "Role",
+     "BIM Coordinator"
+    ],
+    [
+     "Company",
+     "Focus Design Partners (design consultant: masterplanning and design)"
+    ],
+    [
+     "Client",
+     "Qatar Building Engineering Company for PWA (Ashghal)"
+    ],
+    [
+     "Site",
+     "~14.6 million m² (14,620,187 m²)"
+    ],
+    [
+     "Tracks",
+     "Race circuits of 8, 6 and 4 km, a 2 km starting track and an 8.5 km training loop"
+    ],
+    [
+     "Buildings",
+     "33: grandstand, veterinary, broadcasting and administration buildings, substations and utility structures"
+    ],
+    [
+     "Year",
+     "2025 – present (project initiated 2023)"
+    ]
+   ],
+   "desc": "A multi-track desert racing complex for elite camel racing and training, set in a 14.6 million m² landscape. The design reinterprets the tradition of camel racing in a contemporary, softly minimal language drawn from Qatari motifs: perforated facades and deep recesses manage light, shade and ventilation in the desert climate. Around the tracks sit spectator, animal-care and operational facilities, with circulation routes, farming zones and corridors for future expansion. Site services include MV/LV power, track and RGBW lighting, AV and security systems, modelled stormwater drainage, irrigation with treated effluent and a foul-sewer network.",
+   "bullets": [
+    "BIM coordination for the design team across the complex's buildings and disciplines."
+   ]
+  },
+  {
+   "id": "ssdl",
+   "title": "SSDL, Secondary Standards Dosimetry Laboratories",
+   "group": "bim",
+   "role": "BIM Architectural Coordinator",
+   "location": "Al-Sailiya, Qatar",
+   "country": "Qatar",
+   "year": "2025 – present",
+   "scale": "~3,500 m² · ~QAR 100m · LOD 350",
+   "cover": "ssdl-1",
+   "images": [
+    {
+     "src": "ssdl-1",
+     "tab": "ext",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "SSDL, Secondary Standards Dosimetry Laboratories: exterior view 1"
+    },
+    {
+     "src": "ssdl-3",
+     "tab": "ext",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "SSDL, Secondary Standards Dosimetry Laboratories: exterior view 2"
+    },
+    {
+     "src": "ssdl-4",
+     "tab": "ext",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "SSDL, Secondary Standards Dosimetry Laboratories: exterior view 3"
+    },
+    {
+     "src": "ssdl-5",
+     "tab": "ext",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "SSDL, Secondary Standards Dosimetry Laboratories: exterior view 4"
+    },
+    {
+     "src": "ssdl-6",
+     "tab": "ext",
+     "size": [
+      800,
+      367
+     ],
+     "alt": "SSDL, Secondary Standards Dosimetry Laboratories: exterior view 5"
+    },
+    {
+     "src": "ssdl-7",
+     "tab": "ext",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "SSDL, Secondary Standards Dosimetry Laboratories: exterior view 6"
+    },
+    {
+     "src": "ssdl-2",
+     "tab": "int",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "SSDL, Secondary Standards Dosimetry Laboratories: interior view 7"
+    },
+    {
+     "src": "ssdl-8",
+     "tab": "int",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "SSDL, Secondary Standards Dosimetry Laboratories: interior view 8"
+    },
+    {
+     "src": "ssdl-9",
+     "tab": "int",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "SSDL, Secondary Standards Dosimetry Laboratories: interior view 9"
+    },
+    {
+     "src": "ssdl-10",
+     "tab": "int",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "SSDL, Secondary Standards Dosimetry Laboratories: interior view 10"
+    },
+    {
+     "src": "ssdl-11",
+     "tab": "int",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "SSDL, Secondary Standards Dosimetry Laboratories: interior view 11"
+    },
+    {
+     "src": "ssdl-12",
+     "tab": "int",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "SSDL, Secondary Standards Dosimetry Laboratories: interior view 12"
+    },
+    {
+     "src": "ssdl-13",
+     "tab": "int",
+     "size": [
+      800,
+      534
+     ],
+     "alt": "SSDL, Secondary Standards Dosimetry Laboratories: interior view 13"
+    },
+    {
+     "src": "ssdl-14",
+     "tab": "int",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "SSDL, Secondary Standards Dosimetry Laboratories: interior view 14"
+    },
+    {
+     "src": "ssdl-15",
+     "tab": "int",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "SSDL, Secondary Standards Dosimetry Laboratories: interior view 15"
+    }
+   ],
+   "meta": [
+    [
+     "Location",
+     "Al-Sailiya, Qatar"
+    ],
+    [
+     "Role",
+     "BIM Architectural Coordinator"
+    ],
+    [
+     "Company",
+     "Focus Design Partners (design consultant)"
+    ],
+    [
+     "Client",
+     "Qatar Building Engineering Company for PWA (Ashghal)"
+    ],
+    [
+     "Building",
+     "~3,500 m² facility on a ~187,000 m² site · 2 basements + ground + 2 floors"
+    ],
+    [
+     "Model",
+     "LOD 350, issued for approval"
+    ],
+    [
+     "Value",
+     "~QAR 100m"
+    ],
+    [
+     "Year",
+     "2025 – present (project initiated 2024)"
+    ],
+    [
+     "Software",
+     "Revit, Navisworks Manage, BIM 360 / ACC"
+    ]
+   ],
+   "desc": "Qatar's first neutron-calibration facility. The Secondary Standards Dosimetry Laboratories calibrate and verify radiation measurement equipment so that radiation used in medicine and research is safe, accurate and traceable. The plan takes the atom as its idea: a central atrium acts as the nucleus, with four wings for laboratories, research, administration, operations and support, separating public, controlled and high-security zones. Modular laboratory units allow the facility to grow, and deep-set openings in the solid facade give shade and privacy in a contemporary Qatari language.",
+   "bullets": [
+    "Architectural BIM coordination and cross-discipline clash resolution across architecture, structure, MEP and specialist laboratory systems (shielding, HVAC, controlled environments).",
+    "Delivered 4D sequencing and 5D data development to support programme and cost tracking.",
+    "Generated and delivered COBie data for facility handover."
+   ]
+  },
+  {
+   "id": "envlab",
+   "title": "Environmental Laboratory, Mesaimeer",
+   "group": "bim",
+   "role": "BIM Coordinator",
+   "location": "Mesaimeer, Qatar",
+   "country": "Qatar",
+   "year": "2025 – present",
+   "scale": "Extension to ~1,950 m²",
+   "cover": "envlab-1",
+   "images": [
+    {
+     "src": "envlab-1",
+     "tab": "ext",
+     "size": [
+      800,
+      533
+     ],
+     "alt": "Environmental Laboratory, Mesaimeer: exterior view 1"
+    },
+    {
+     "src": "envlab-2",
+     "tab": "ext",
+     "size": [
+      800,
+      533
+     ],
+     "alt": "Environmental Laboratory, Mesaimeer: exterior view 2"
+    },
+    {
+     "src": "envlab-3",
+     "tab": "ext",
+     "size": [
+      800,
+      533
+     ],
+     "alt": "Environmental Laboratory, Mesaimeer: exterior view 3"
+    },
+    {
+     "src": "envlab-4",
+     "tab": "ext",
+     "size": [
+      800,
+      533
+     ],
+     "alt": "Environmental Laboratory, Mesaimeer: exterior view 4"
+    },
+    {
+     "src": "envlab-5",
+     "tab": "ext",
+     "size": [
+      800,
+      533
+     ],
+     "alt": "Environmental Laboratory, Mesaimeer: exterior view 5"
+    },
+    {
+     "src": "envlab-6",
+     "tab": "int",
+     "size": [
+      800,
+      533
+     ],
+     "alt": "Environmental Laboratory, Mesaimeer: interior view 6"
+    }
+   ],
+   "meta": [
+    [
+     "Location",
+     "Mesaimeer, Qatar"
+    ],
+    [
+     "Role",
+     "BIM Coordinator"
+    ],
+    [
+     "Company",
+     "Focus Design Partners (design consultant)"
+    ],
+    [
+     "Client",
+     "Qatar Building Engineering Company for PWA (Ashghal)"
+    ],
+    [
+     "Scope",
+     "Major extension to the existing Environmental Laboratories, expanding the facility to ~1,950 m²"
+    ],
+    [
+     "Year",
+     "2025 – present (project initiated 2024)"
+    ]
+   ],
+   "desc": "A national environmental laboratory that supports Qatar's environmental monitoring, scientific analysis, pollutant management and public-health protection. The extension adds specialised laboratory spaces with operational, administrative and staff-support areas, laid out around safe, efficient lab workflows and built with responsible materials and environmentally conscious building systems.",
+   "bullets": [
+    "BIM coordination for the design team across disciplines."
+   ]
+  },
+  {
+   "id": "ose",
+   "title": "OSE, Outfield Spectator Experience",
+   "group": "bim",
+   "role": "BIM Coordinator, contractor side",
+   "location": "Qiddiya City, Saudi Arabia",
+   "country": "KSA",
+   "year": "2025 – present",
+   "scale": "~150,000 m² spectator belt",
+   "cover": "ose-1",
+   "images": [
+    {
+     "src": "ose-1",
+     "tab": "ext",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "OSE, Outfield Spectator Experience: exterior view 1"
+    },
+    {
+     "src": "ose-2",
+     "tab": "ext",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "OSE, Outfield Spectator Experience: exterior view 2"
+    },
+    {
+     "src": "ose-3",
+     "tab": "ext",
+     "size": [
+      800,
+      400
+     ],
+     "alt": "OSE, Outfield Spectator Experience: exterior view 3"
+    },
+    {
+     "src": "ose-4",
+     "tab": "ext",
+     "size": [
+      800,
+      400
+     ],
+     "alt": "OSE, Outfield Spectator Experience: exterior view 4"
+    },
+    {
+     "src": "ose-5",
+     "tab": "ext",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "OSE, Outfield Spectator Experience: exterior view 5"
+    }
+   ],
+   "meta": [
+    [
+     "Location",
+     "Qiddiya City, Saudi Arabia"
+    ],
+    [
+     "Role",
+     "BIM Coordinator, contractor side"
+    ],
+    [
+     "Company",
+     "Focus Design Partners"
+    ],
+    [
+     "Client",
+     "Test & Training Middle East GmbH / Qiddiya Investment Company"
+    ],
+    [
+     "Scale",
+     "~150,000 m² motorsports spectator belt"
+    ],
+    [
+     "Value",
+     "Parent project ~US$500m"
+    ],
+    [
+     "Stage",
+     "From the start of Detailed Design"
+    ],
+    [
+     "Year",
+     "2025 – present (project initiated 2024)"
+    ],
+    [
+     "Software",
+     "Revit, Navisworks Manage, BIM 360 / ACC"
+    ]
+   ],
+   "desc": "A scalable spectator environment for Qiddiya City's Motorsports Precinct: a flexible, terraced seating belt that expands for major events (up to ~45,000 spectators) and returns to public parkland between races, integrating 16 buildings, landscape and full site infrastructure.",
+   "bullets": [
+    "4D sequencing and model-based quantity analysis across the spectator belt and supporting facilities.",
+    "Executive-level BIM reporting to client leadership on coordination and delivery status.",
+    "Coordinated BIM deliverables with architecture, landscape and infrastructure disciplines."
+   ]
+  },
+  {
+   "id": "nmdc",
+   "title": "New Murabba Activation Center (NMDC 2B01)",
+   "group": "bim",
+   "role": "BIM Architectural Coordinator, fit-out model",
+   "location": "Riyadh, Saudi Arabia",
+   "country": "KSA",
+   "year": "2026 – present",
+   "scale": "LOD 300 → 400 fit-out",
+   "cover": "nmdc-1",
+   "images": [
+    {
+     "src": "nmdc-1",
+     "tab": "ext",
+     "size": [
+      800,
+      533
+     ],
+     "alt": "Illustrative view of New Murabba and The Mukaab (not project imagery)"
+    }
+   ],
+   "meta": [
+    [
+     "Location",
+     "Downtown Riyadh, Saudi Arabia"
+    ],
+    [
+     "Role",
+     "BIM Architectural Coordinator, interior fit-out model"
+    ],
+    [
+     "Company",
+     "Focus Design Partners, via Tilke Focus Design (Tilke GmbH + Focus Design Partners)"
+    ],
+    [
+     "Client",
+     "New Murabba, via TXG and ICAD"
+    ],
+    [
+     "Scope",
+     "Interior design and MEP engineering; my part: fit-out model of one building (2B01) within a ~SAR 5bn development"
+    ],
+    [
+     "Model",
+     "LOD 300 → LOD 400"
+    ],
+    [
+     "Year",
+     "2026 – present (awarded January 2026)"
+    ],
+    [
+     "Image",
+     "Illustrative view of New Murabba and The Mukaab, not project imagery"
+    ]
+   ],
+   "desc": "A landmark hub in downtown Riyadh that presents the New Murabba masterplan and The Mukaab to stakeholders, investors, tenants and the public. Five interconnected buildings tell the story as an immersive, interactive sequence: VVIP lounges, digital galleries, mock-up apartments and curated installations, with modular exhibition design and high-tech systems so the spaces can host large events as well as everyday visits.",
+   "bullets": [
+    "Interior design modelling and coordination for the architectural fit-out.",
+    "Coordinate architectural and MEP fit-out models against the facade, ICAD plumbing/MEP, ICAD core and shell, steel structure and concrete structure models."
+   ]
+  },
+  {
+   "id": "ghaf",
+   "title": "MAF Ghaf Woods, Residential Complex",
+   "group": "bim",
+   "role": "Architect / BIM Coordinator",
+   "location": "Dubai, UAE",
+   "country": "UAE",
+   "year": "2024",
+   "scale": "~AED 18.7m · Majid Al Futtaim",
+   "cover": "ghaf-1",
+   "images": [
+    {
+     "src": "ghaf-1",
+     "tab": "ext",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "MAF Ghaf Woods, Residential Complex: exterior view 1"
+    },
+    {
+     "src": "ghaf-2",
+     "tab": "ext",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "MAF Ghaf Woods, Residential Complex: exterior view 2"
+    }
+   ],
+   "meta": [
+    [
+     "Location",
+     "Dubai, UAE"
+    ],
+    [
+     "Role",
+     "Architect / BIM Coordinator"
+    ],
+    [
+     "Company",
+     "Studio I, Sarajevo"
+    ],
+    [
+     "Client",
+     "Majid Al Futtaim"
+    ],
+    [
+     "Value",
+     "~AED 18.7m"
+    ],
+    [
+     "Stages",
+     "SD → DD → IFC · LOD 300"
+    ],
+    [
+     "Year",
+     "2024"
+    ],
+    [
+     "Software",
+     "Revit, Dynamo, Navisworks, BIM 360, AutoCAD"
+    ]
+   ],
+   "desc": "A nature-integrated residential community in Dubai with mid-rise buildings, landscaped public spaces and high-end amenities, blending urban comfort with its natural setting.",
+   "bullets": [
+    "Took over the project from a Japanese consultant at concept and issued 2 IFC packages through to contractor handover.",
+    "Led architecture discipline BIM coordination with structure and MEP in Revit and Navisworks, resolving cross-discipline issues.",
+    "Developed and maintained Revit templates, view standards and project parameters.",
+    "Produced detailed design and IFC documentation from design development to tender."
+   ]
+  },
+  {
+   "id": "pja",
+   "title": "Palm Jebel Ali, Fronds A–F",
+   "group": "bim",
+   "role": "Mid-level Architect, model federation",
+   "location": "Dubai, UAE",
+   "country": "UAE",
+   "year": "2023",
+   "scale": "~AED 3.5bn+",
+   "cover": "pja-1",
+   "images": [
+    {
+     "src": "pja-1",
+     "tab": "ext",
+     "size": [
+      800,
+      444
+     ],
+     "alt": "Palm Jebel Ali, Fronds A–F: exterior view 1"
+    },
+    {
+     "src": "pja-2",
+     "tab": "ext",
+     "size": [
+      800,
+      424
+     ],
+     "alt": "Palm Jebel Ali, Fronds A–F: exterior view 2"
+    },
+    {
+     "src": "pja-3",
+     "tab": "ext",
+     "size": [
+      800,
+      445
+     ],
+     "alt": "Palm Jebel Ali, Fronds A–F: exterior view 3"
+    }
+   ],
+   "meta": [
+    [
+     "Location",
+     "Dubai, UAE"
+    ],
+    [
+     "Role",
+     "Mid-level Architect, drafting and model federation"
+    ],
+    [
+     "Company",
+     "Studio I, Sarajevo"
+    ],
+    [
+     "Value",
+     "~AED 3.5bn+ (Fronds A–F)"
+    ],
+    [
+     "Stages",
+     "SD → DD → IFC"
+    ],
+    [
+     "Year",
+     "2023"
+    ],
+    [
+     "Software",
+     "Revit, Navisworks, BIM 360, AutoCAD"
+    ]
+   ],
+   "desc": "One of Dubai's landmark island projects within the Palm masterplan: high-end villas, beachfront residences and community infrastructure requiring precise coordination between international design teams.",
+   "bullets": [
+    "Drafting and model federation across 2 design teams; met all approvals and deadlines.",
+    "Coordinated federated models across architecture, structure and MEP teams.",
+    "Created and maintained Revit families, templates and parameters to minimise model errors.",
+    "Worked with the Dubai-based consultant team on compliance with local codes."
+   ]
+  },
+  {
+   "id": "cpk",
+   "title": "CPK Airport (Foster + Partners)",
+   "group": "bim",
+   "role": "BIM Consultant, Walter AEC",
+   "location": "Poland",
+   "country": "Poland",
+   "year": "2025",
+   "scale": "~EUR 150m · Foster + Partners",
+   "cover": "cpk-1",
+   "images": [
+    {
+     "src": "cpk-1",
+     "tab": "ext",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "CPK Airport (Foster + Partners): exterior view 1"
+    }
+   ],
+   "meta": [
+    [
+     "Location",
+     "Poland"
+    ],
+    [
+     "Role",
+     "BIM Consultant"
+    ],
+    [
+     "Company",
+     "Walter AEC, supporting Foster + Partners"
+    ],
+    [
+     "Team",
+     "~10-person team embedded with ~10 Foster + Partners staff"
+    ],
+    [
+     "Stage",
+     "Detailed Design toward authority approval"
+    ],
+    [
+     "Value",
+     "~EUR 150m"
+    ],
+    [
+     "Year",
+     "2025"
+    ],
+    [
+     "Software",
+     "Revit, Navisworks Manage, Dynamo, AutoCAD"
+    ]
+   ],
+   "desc": "A six-month consultancy engagement supporting Foster + Partners on the CPK Airport programme in Poland, focused on facade and roof package coordination and Revit standardisation across the design team.",
+   "bullets": [
+    "Coordinated facade and roof packages and audited federated models.",
+    "Built a parametric Revit curtain wall plugin that loads manufacturer mullion profiles and generates the family automatically, cutting facade and roof clashes by ~20% and speeding up setup on repetitive bays.",
+    "Helped develop the initial concept and prototype of the practice's first AI-assisted Revit plugin.",
+    "Introduced Dynamo automation for annotation and routine modelling, and trained 5 team members to competent Dynamo users."
+   ]
+  },
+  {
+   "id": "amaala",
+   "title": "Amaala Staff Village",
+   "group": "design",
+   "role": "Architect / BIM Coordinator, technical lead",
+   "location": "Red Sea coast, Saudi Arabia",
+   "country": "KSA",
+   "year": "2023",
+   "scale": "3 packages in 8 weeks · LOD 400",
+   "cover": "amaala-2",
+   "images": [
+    {
+     "src": "amaala-2",
+     "tab": "ext",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "Amaala Staff Village: exterior view 1"
+    },
+    {
+     "src": "amaala-1",
+     "tab": "ext",
+     "size": [
+      800,
+      643
+     ],
+     "alt": "Amaala Staff Village: exterior view 2"
+    },
+    {
+     "src": "amaala-3",
+     "tab": "ext",
+     "size": [
+      800,
+      643
+     ],
+     "alt": "Amaala Staff Village: exterior view 3"
+    },
+    {
+     "src": "amaala-4",
+     "tab": "ext",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "Amaala Staff Village: exterior view 4"
+    },
+    {
+     "src": "amaala-5",
+     "tab": "ext",
+     "size": [
+      800,
+      800
+     ],
+     "alt": "Amaala Staff Village: exterior view 5"
+    }
+   ],
+   "meta": [
+    [
+     "Location",
+     "Red Sea coast, Saudi Arabia"
+    ],
+    [
+     "Role",
+     "Architect / BIM Coordinator, technical lead in the concept design team"
+    ],
+    [
+     "Company",
+     "Studio I, Sarajevo"
+    ],
+    [
+     "Value",
+     "~SAR 1.7bn (Amaala Village masterplan)"
+    ],
+    [
+     "Stages",
+     "Concept → SD → DD → IFC · LOD 300 → 350 → 400"
+    ],
+    [
+     "Year",
+     "2023"
+    ],
+    [
+     "Software",
+     "Revit, BIM 360, AutoCAD"
+    ]
+   ],
+   "desc": "Part of Saudi Arabia's Vision 2030: a large residential development for the workforce supporting the Amaala luxury destination on the Red Sea coast, with residential units, community facilities and infrastructure built to high standards of sustainability and operational efficiency.",
+   "bullets": [
+    "Member of the concept design team for one building as technical lead, drafter and modeller; presented massing options and FLS corridor layouts to the client.",
+    "Coordinated federated models across architecture, structure and MEP in Revit and BIM 360.",
+    "Delivered 3 documentation packages on an 8-week programme, meeting the client's LOD 400 requirement."
+   ]
+  },
+  {
+   "id": "khalifa",
+   "title": "Khalifa City Residential Development",
+   "group": "design",
+   "role": "Senior Architect / Designer, led 5-person team",
+   "location": "Abu Dhabi, UAE",
+   "country": "UAE",
+   "year": "2024 – 2025",
+   "scale": "Concept → schematic design",
+   "cover": "khalifa-1",
+   "images": [
+    {
+     "src": "khalifa-1",
+     "tab": "ext",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "Khalifa City Residential Development: exterior view 1"
+    },
+    {
+     "src": "khalifa-2",
+     "tab": "ext",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "Khalifa City Residential Development: exterior view 2"
+    },
+    {
+     "src": "khalifa-3",
+     "tab": "ext",
+     "size": [
+      800,
+      489
+     ],
+     "alt": "Khalifa City Residential Development: exterior view 3"
+    },
+    {
+     "src": "khalifa-4",
+     "tab": "ext",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "Khalifa City Residential Development: exterior view 4"
+    },
+    {
+     "src": "khalifa-5",
+     "tab": "ext",
+     "size": [
+      800,
+      1067
+     ],
+     "alt": "Khalifa City Residential Development: exterior view 5"
+    },
+    {
+     "src": "khalifa-6",
+     "tab": "ext",
+     "size": [
+      800,
+      1067
+     ],
+     "alt": "Khalifa City Residential Development: exterior view 6"
+    },
+    {
+     "src": "khalifa-7",
+     "tab": "dwg",
+     "size": [
+      800,
+      525
+     ],
+     "alt": "Khalifa City Residential Development: drawing 7"
+    }
+   ],
+   "meta": [
+    [
+     "Location",
+     "Abu Dhabi, UAE"
+    ],
+    [
+     "Role",
+     "Senior Architect / Designer"
+    ],
+    [
+     "Stages",
+     "Concept → Schematic Design"
+    ],
+    [
+     "Company",
+     "Studio I, Sarajevo"
+    ],
+    [
+     "Year",
+     "2024 – 2025"
+    ],
+    [
+     "Software",
+     "Revit, SketchUp, AutoCAD, Photoshop"
+    ]
+   ],
+   "desc": "A high-end residential development in Abu Dhabi: upscale 2- to 4-bedroom apartments with rental units over basement parking, 5 levels and rooftop amenities including a gym, taken from concept through schematic design.",
+   "bullets": [
+    "Led a 5-person team from concept through schematic design.",
+    "Developed building volume, massing and conceptual facade studies in Revit and SketchUp.",
+    "Calculated BUA and non-BUA area breakdowns supporting the client's project value estimate.",
+    "Produced renderings and presentation material for client design reviews.",
+    "Aligned early-stage models with project BIM standards."
+   ]
+  },
+  {
+   "id": "meryam",
+   "title": "Meryam Island, Residential Development",
+   "group": "design",
+   "role": "Architect / BIM Modeler",
+   "location": "Sharjah, UAE",
+   "country": "UAE",
+   "year": "2024",
+   "scale": "SD → IFA / IFC · LOD 300",
+   "cover": "meryam-1",
+   "images": [
+    {
+     "src": "meryam-1",
+     "tab": "ext",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "Meryam Island, Residential Development: exterior view 1"
+    },
+    {
+     "src": "meryam-2",
+     "tab": "ext",
+     "size": [
+      800,
+      450
+     ],
+     "alt": "Meryam Island, Residential Development: exterior view 2"
+    },
+    {
+     "src": "meryam-3",
+     "tab": "ext",
+     "size": [
+      800,
+      536
+     ],
+     "alt": "Meryam Island, Residential Development: exterior view 3"
+    }
+   ],
+   "meta": [
+    [
+     "Location",
+     "Sharjah, UAE"
+    ],
+    [
+     "Role",
+     "Architect / BIM Modeler"
+    ],
+    [
+     "Company",
+     "Studio I, Sarajevo"
+    ],
+    [
+     "Value",
+     "~AED 4.5m"
+    ],
+    [
+     "Stages",
+     "SD → DD → IFA / IFC · LOD 300"
+    ],
+    [
+     "Year",
+     "2024"
+    ],
+    [
+     "Software",
+     "Revit, Dynamo, AutoCAD, BIM 360"
+    ]
+   ],
+   "desc": "A mixed-use waterfront development in Sharjah with mid-rise residential buildings, retail and public promenades overlooking the Arabian Gulf, part of a wider urban regeneration effort.",
+   "bullets": [
+    "Design documentation and multidisciplinary coordination through to construction issue.",
+    "Created and managed architectural BIM models across multiple building types.",
+    "Prepared detailed drawings, schedules and documentation packages for design and tender.",
+    "Used Dynamo to streamline repetitive modelling and annotation."
+   ]
+  },
+  {
+   "id": "bjelasnica",
+   "title": "Bjelašnica Ski-Resort Masterplan, Competition Entry",
+   "group": "design",
+   "role": "Project Designer, Tekton Studio",
+   "location": "Bjelašnica, Bosnia & Herzegovina",
+   "country": "Bosnia & Herzegovina",
+   "year": "2019 – 2022",
+   "scale": "Competition masterplan",
+   "cover": "bjelasnica-1",
+   "images": [
+    {
+     "src": "bjelasnica-1",
+     "tab": "ext",
+     "size": [
+      800,
+      1102
+     ],
+     "alt": "Bjelašnica Ski-Resort Masterplan, Competition Entry: exterior view 1"
+    },
+    {
+     "src": "bjelasnica-2",
+     "tab": "ext",
+     "size": [
+      800,
+      1172
+     ],
+     "alt": "Bjelašnica Ski-Resort Masterplan, Competition Entry: exterior view 2"
+    },
+    {
+     "src": "bjelasnica-3",
+     "tab": "ext",
+     "size": [
+      800,
+      1105
+     ],
+     "alt": "Bjelašnica Ski-Resort Masterplan, Competition Entry: exterior view 3"
+    },
+    {
+     "src": "bjelasnica-4",
+     "tab": "ext",
+     "size": [
+      800,
+      1175
+     ],
+     "alt": "Bjelašnica Ski-Resort Masterplan, Competition Entry: exterior view 4"
+    },
+    {
+     "src": "bjelasnica-5",
+     "tab": "dwg",
+     "size": [
+      800,
+      1138
+     ],
+     "alt": "Bjelašnica Ski-Resort Masterplan, Competition Entry: drawing 5"
+    }
+   ],
+   "meta": [
+    [
+     "Location",
+     "Bjelašnica, Bosnia & Herzegovina"
+    ],
+    [
+     "Role",
+     "Project Designer"
+    ],
+    [
+     "Company",
+     "Tekton Studio, Sarajevo"
+    ],
+    [
+     "Type",
+     "Competition proposal, whole-site masterplan"
+    ],
+    [
+     "Software",
+     "Blender (terrain), Revit"
+    ],
+    [
+     "Year",
+     "2019 – 2022"
+    ]
+   ],
+   "desc": "A competition proposal to redesign the whole Bjelašnica site as one resort: ski areas and lifts, a park and hotels, set out in a single masterplan. The terrain was modelled accurately in Blender and imported into Revit, where every building in the proposal was modelled on the real topography.",
+   "bullets": [
+    "Built the masterplan on an accurate site model: terrain from Blender, buildings modelled in Revit.",
+    "Modelled each part of the proposal (ski resort, park, hotels) for the renders and the masterplan."
+   ]
+  },
+  {
+   "id": "breka",
+   "title": "Residential Complex, Breka",
+   "group": "design",
+   "role": "Project Designer, technical design",
+   "location": "Breka, Sarajevo, Bosnia & Herzegovina",
+   "country": "Bosnia & Herzegovina",
+   "year": "2019 – 2022",
+   "scale": "3 basements + 11 floors, piled",
+   "cover": "breka-1",
+   "images": [
+    {
+     "src": "breka-1",
+     "tab": "dwg",
+     "size": [
+      800,
+      795
+     ],
+     "alt": "Residential Complex, Breka: drawing 1"
+    },
+    {
+     "src": "breka-2",
+     "tab": "dwg",
+     "size": [
+      800,
+      840
+     ],
+     "alt": "Residential Complex, Breka: drawing 2"
+    },
+    {
+     "src": "breka-3",
+     "tab": "dwg",
+     "size": [
+      800,
+      825
+     ],
+     "alt": "Residential Complex, Breka: drawing 3"
+    },
+    {
+     "src": "breka-4",
+     "tab": "dwg",
+     "size": [
+      800,
+      879
+     ],
+     "alt": "Residential Complex, Breka: drawing 4"
+    },
+    {
+     "src": "breka-5",
+     "tab": "dwg",
+     "size": [
+      800,
+      865
+     ],
+     "alt": "Residential Complex, Breka: drawing 5"
+    },
+    {
+     "src": "breka-6",
+     "tab": "dwg",
+     "size": [
+      800,
+      793
+     ],
+     "alt": "Residential Complex, Breka: drawing 6"
+    }
+   ],
+   "meta": [
+    [
+     "Location",
+     "Breka, Sarajevo, Bosnia & Herzegovina"
+    ],
+    [
+     "Role",
+     "Project Designer, technical design & coordination"
+    ],
+    [
+     "Company",
+     "Tekton Studio, Sarajevo"
+    ],
+    [
+     "Building",
+     "3 underground levels + ground floor + 10 upper floors (~31.6 m)"
+    ],
+    [
+     "Year",
+     "2019 – 2022"
+    ]
+   ],
+   "desc": "A residential complex built into a hillside in Breka, Sarajevo, on ground prone to soil erosion. The hardest part was below ground: underground levels for parking and rental units, and foundations on piles to make the slope buildable.",
+   "bullets": [
+    "Technical design: resolving the technical issues of the underground levels and piled foundations on an eroding slope.",
+    "Drawings and coordination, including plumbing and MEP."
+   ]
+  },
+  {
+   "id": "vrace",
+   "title": "Villa Vraca",
+   "group": "design",
+   "role": "Project Designer, sole designer",
+   "location": "Vraca, Sarajevo, Bosnia & Herzegovina",
+   "country": "Bosnia & Herzegovina",
+   "year": "2019 – 2022",
+   "scale": "Two-apartment villa",
+   "cover": "vrace-1",
+   "images": [
+    {
+     "src": "vrace-1",
+     "tab": "ext",
+     "size": [
+      800,
+      447
+     ],
+     "alt": "Villa Vraca: exterior view 1"
+    },
+    {
+     "src": "vrace-2",
+     "tab": "ext",
+     "size": [
+      800,
+      386
+     ],
+     "alt": "Villa Vraca: exterior view 2"
+    },
+    {
+     "src": "vrace-3",
+     "tab": "ext",
+     "size": [
+      800,
+      451
+     ],
+     "alt": "Villa Vraca: exterior view 3"
+    },
+    {
+     "src": "vrace-4",
+     "tab": "dwg",
+     "size": [
+      800,
+      465
+     ],
+     "alt": "Villa Vraca: drawing 4"
+    },
+    {
+     "src": "vrace-5",
+     "tab": "dwg",
+     "size": [
+      800,
+      545
+     ],
+     "alt": "Villa Vraca: drawing 5"
+    }
+   ],
+   "meta": [
+    [
+     "Location",
+     "Vraca, Sarajevo, Bosnia & Herzegovina"
+    ],
+    [
+     "Role",
+     "Project Designer, sole designer of concept & schematic design"
+    ],
+    [
+     "Company",
+     "Tekton Studio, Sarajevo"
+    ],
+    [
+     "Building",
+     "Two large apartments (Lamela A and B): garage level + ground floor + first floor, flat roof, pool"
+    ],
+    [
+     "Status",
+     "Foundations built"
+    ],
+    [
+     "Year",
+     "2019 – 2022"
+    ]
+   ],
+   "desc": "A new villa replacing a demolished house high above Sarajevo. The building is split into two large apartments, one in each half, both looking out over the whole city. Few slopes in Sarajevo get enough sun, so solar studies set the orientation and layout.",
+   "bullets": [
+    "Developed the concept and schematic design on my own and presented it to the client.",
+    "Ran solar studies to orient the apartments for daylight and views.",
+    "Shared the Revit model with the structural engineers for review and approval; construction started and the foundations were built."
+   ]
+  },
+  {
+   "id": "thesis",
+   "title": "Optimising Contemporary Housing: Terraced Houses in Goražde",
+   "group": "design",
+   "role": "M.Arch thesis",
+   "location": "Goražde, Bosnia & Herzegovina",
+   "country": "Bosnia & Herzegovina",
+   "year": "2022 / 23",
+   "scale": "~34,000 m² site · terraced housing",
+   "cover": "thesis-1",
+   "images": [
+    {
+     "src": "thesis-1",
+     "tab": "ext",
+     "size": [
+      800,
+      184
+     ],
+     "alt": "Optimising Contemporary Housing: Terraced Houses in Goražde: exterior view 1"
+    },
+    {
+     "src": "thesis-2",
+     "tab": "ext",
+     "size": [
+      701,
+      258
+     ],
+     "alt": "Optimising Contemporary Housing: Terraced Houses in Goražde: exterior view 2"
+    },
+    {
+     "src": "thesis-3",
+     "tab": "ext",
+     "size": [
+      692,
+      392
+     ],
+     "alt": "Optimising Contemporary Housing: Terraced Houses in Goražde: exterior view 3"
+    },
+    {
+     "src": "thesis-4",
+     "tab": "dwg",
+     "size": [
+      474,
+      412
+     ],
+     "alt": "Optimising Contemporary Housing: Terraced Houses in Goražde: drawing 4"
+    },
+    {
+     "src": "thesis-5",
+     "tab": "dwg",
+     "size": [
+      488,
+      340
+     ],
+     "alt": "Optimising Contemporary Housing: Terraced Houses in Goražde: drawing 5"
+    },
+    {
+     "src": "thesis-6",
+     "tab": "dwg",
+     "size": [
+      488,
+      340
+     ],
+     "alt": "Optimising Contemporary Housing: Terraced Houses in Goražde: drawing 6"
+    },
+    {
+     "src": "thesis-7",
+     "tab": "dwg",
+     "size": [
+      439,
+      336
+     ],
+     "alt": "Optimising Contemporary Housing: Terraced Houses in Goražde: drawing 7"
+    },
+    {
+     "src": "thesis-8",
+     "tab": "dwg",
+     "size": [
+      800,
+      1131
+     ],
+     "alt": "Optimising Contemporary Housing: Terraced Houses in Goražde: drawing 8"
+    }
+   ],
+   "meta": [
+    [
+     "Type",
+     "M.Arch thesis, conceptual project of terraced houses"
+    ],
+    [
+     "School",
+     "Faculty of Architecture, University of Sarajevo"
+    ],
+    [
+     "Mentors",
+     "Doc. dr. Vedad Islambegović; Van. prof. Slađana Miljanović"
+    ],
+    [
+     "Location",
+     "Rasadnik settlement, Goražde, Bosnia & Herzegovina"
+    ],
+    [
+     "Site",
+     "~34,000 m², former agricultural land"
+    ],
+    [
+     "Year",
+     "2022 / 23"
+    ]
+   ],
+   "desc": "A settlement of terraced houses on former farmland on the edge of Goražde, between individual family houses and a supermarket. The volumes are kept low so they don't dominate their surroundings. Entrances face the internal road; the ground floor holds service areas and garages built into the houses, and the upper floors hold living spaces or groups of bedrooms, in two house types.",
+   "bullets": [
+    "Masterplan, two house types, floor plans and sections, and renders.",
+    "Structure of load-bearing reinforced-concrete and masonry walls with slabs: the concrete walls carry the cantilevered volumes without extra beams, keeping the interiors free of visual obstacles."
+   ]
+  }
+ ],
+ "tools": [
+  {
+   "id": "syncinator",
+   "name": "Faruk Syncinator 6000",
+   "short": "One-button Sync & Relinquish",
+   "platform": "Revit",
+   "tech": "C# · Revit API",
+   "status": "available",
+   "problem": "Syncing with Central and releasing worksharing ownership is a repeated, multi-step routine for every user on a workshared model.",
+   "what": "One button on its own ribbon tab: Synchronize with Central, then Relinquish All Mine (borrowed elements, worksets and settings), then a \"Sync complete\" message. If Revit reports a problem, it shows the error and stops.",
+   "impact": "Deployed and in daily use across the 50-person practice at Focus Design Partners: one click instead of a multi-step routine.",
+   "detail": "One button for Synchronize with Central plus Relinquish All Mine. One click syncs with your current sync settings, then hands back all borrowed elements, worksets and settings, and confirms when both are done. If Revit reports a problem (central not reachable, an element owned by someone else), the error is shown and nothing more is done. Works in workshared project files only.",
+   "steps": [
+    "Close Revit and run FarukSyncinator6000_Setup_v1.0.0.exe (administrator rights), accept the terms and tick your Revit versions. If an older Syncinator is installed, setup offers to remove it first.",
+    "Start Revit and choose Always Load if it asks about the unsigned add-in.",
+    "Open a workshared project (central or local). On the Faruk Syncinator 6000 ribbon tab, click the button: it syncs with central, relinquishes everything you hold and shows \"Sync complete\". The button is greyed out in non-workshared files and families."
+   ],
+   "images": [],
+   "download": {
+    "version": "1.0.0",
+    "file": "assets/downloads/FarukSyncinator6000_v1.0.0.zip",
+    "size": "1.6 MB",
+    "req": "Revit 2023, 2024 or 2026 (64-bit), Windows 10 or 11, administrator rights to install. The setup is not code-signed: Windows SmartScreen may ask you to confirm, and Revit asks once about an unsigned add-in (choose Always Load).",
+    "includes": "Setup (.exe) with its SHA-256 checksum, README, terms of use and third-party notices"
+   }
+  },
+  {
+   "id": "thermalbridge",
+   "name": "Faruk Thermal Bridge Checker",
+   "short": "Envelope coloured by U-value",
+   "platform": "Revit",
+   "tech": "C# · Revit API · beta",
+   "status": "available",
+   "problem": "Thermal bridges in the envelope are hard to see in a model until someone runs a separate energy analysis.",
+   "what": "Finds the outside faces of the envelope (also in linked models), works out the local U-value every 0.25 m from the layer thicknesses and material conductivities, and colours the envelope in a 3D view: red is well insulated, blue is a thermal bridge. Lists the largest bridges and any missing material data. The model itself is not changed.",
+   "impact": "Weak spots in the envelope become visible during design review, straight from the Revit model. A design aid, not a compliance calculation.",
+   "detail": "Colours the building envelope in Revit by U-value, so thermal bridges show up in 3D. It finds the outside faces of walls, roofs, floors, exposed structure, doors and windows (also in linked models), and every 0.25 m casts a line inward through each layer until it reaches a conditioned room. From the layer thicknesses and the materials' thermal conductivity it works out the local U-value, U = 1 / (Rsi + Σ thickness/λ + Rse), and paints it in a 3D view: red and orange are well insulated, blue is a thermal bridge (scale 0.1 to 3.0 W/m²K). At the end it lists the largest bridges and any missing data, and writes a full result file. Your model elements are not changed; it only adds two 3D views and a display style. A design-review aid, not a compliance calculation: the U-values are one-dimensional, point by point, with no 2D or 3D heat flow.",
+   "steps": [
+    "Prepare the model: thermal conductivity on the materials (Manage > Materials > Thermal), rooms in every conditioned space, Function = Exterior on external wall and door types, and a U-value on the door and window types. Materials without data get a rough default by name and are listed at the end.",
+    "Close Revit and run FarukThermalBridge_Setup_v0.1.0.exe (administrator rights), accept the terms and tick your Revit versions. Start Revit and choose Always Load if it asks about the unsigned add-in.",
+    "On the Faruk Thermal Bridge tab, click Colour Envelope. A whole building can take 10 to 40 minutes; a progress window shows how far it is and has Cancel.",
+    "The tool opens the 3D view TB_Thermal_Envelope (shown below). Clear Colours removes the colours. Per-model settings (which links take part, unconditioned rooms, point spacing, the U-value that counts as a bridge) are in a JSON file whose path the tool shows."
+   ],
+   "images": [
+    {
+     "src": "assets/img/thermalbridge-1.webp",
+     "alt": "Revit 3D view of a single-storey building coloured by U-value: walls and roof red (well insulated), doors, windows and roof openings blue (thermal bridges), with the colour legend (signage blurred)"
+    }
+   ],
+   "download": {
+    "version": "0.1.0 (beta)",
+    "file": "assets/downloads/FarukThermalBridge_v0.1.0.zip",
+    "size": "1.6 MB",
+    "req": "Revit 2023 to 2026 (64-bit), Windows 10 or 11, administrator rights to install. Beta: tested in Revit 2023; 2024 to 2026 are built from the same code but not yet tested inside Revit. The setup is not code-signed: Windows SmartScreen may ask you to confirm, and Revit asks once about an unsigned add-in (choose Always Load).",
+    "includes": "Setup (.exe) with its SHA-256 checksum, README, terms of use and third-party notices"
+   }
+  },
+  {
+   "id": "boq",
+   "name": "Faruk BIM Tools: BOQ Item (5D)",
+   "short": "Model types → BOQ systems & codes",
+   "platform": "Revit",
+   "tech": "C# · Revit API · in development",
+   "status": "dev",
+   "problem": "Revit categories don't match the bill of quantities: a ceiling bulkhead modelled as a wall belongs to the ceiling system, and one Revit schedule can't give tiles in m² and columns in m³.",
+   "what": "Assigns each family type to a BOQ system from a preset list, numbers it as FacilityCode.Discipline.BOQ_Code.Sequence and exports the schedule straight to Excel with a summary and the quantities in each item's own unit.",
+   "impact": "Quantities come out of the model already sorted by BOQ system and in the right units, ready for 5D cost work. Already in use while it is being finished.",
+   "detail": "Work in progress, about half done; not yet available to download. Links the Revit model to the bill of quantities. It lists the family types in scope with their element count and model BOQ description, and lets you assign each type to a BOQ system from a preset list (loaded from an Excel system list), so an element counts where it belongs in the BOQ, not where Revit puts it: a ceiling bulkhead modelled as a wall, for example, goes to the ceiling system. It then numbers every type as FacilityCode.Discipline.BOQ_Code.Sequence, with the sequence restarting at 01 in each system; a preview shows the new codes in green before anything changes, and types without a system are left as they are. The schedule exports straight from Revit to Excel with a summary and the quantities in each item's own unit, for example square metres for tiles and cubic metres for columns, which a single Revit schedule cannot mix.",
+   "steps": [],
+   "images": [
+    {
+     "src": "assets/img/boq-item-1.webp",
+     "alt": "BOQ Item window in Revit: facility code and discipline, preset systems per family type, element counts and the new BOQ_Item codes in green (project, family and type names blurred)"
+    }
+   ],
+   "download": null
+  },
+  {
+   "id": "clashreport",
+   "name": "Faruk ClashReport 6000inator",
+   "short": "Readable clash reports + live review workbook",
+   "platform": "Navisworks",
+   "tech": "C# · Navisworks API",
+   "status": "included",
+   "problem": "Navisworks' default clash report is hard to read for reviewers outside the BIM team.",
+   "what": "Exports an HTML report with a picture per clash and/or an Excel workbook, organised by clash test and clash group. Each clash shows status, distance, location, assignee, comments, source files and the Revit Element ID of the instance itself. The workbook is made for live review by several people at once on OneDrive, SharePoint or Teams.",
+   "impact": "Reviewers and modellers who don't use Navisworks can check their clashes, set a status and respond without learning the software.",
+   "detail": "Exports Clash Detective results as an HTML report with a picture per clash and/or an Excel workbook (a CSV-only export is still there for very large jobs), organised by clash test and clash group (whose scope). Each clash shows its name, status, distance, location, description, assignee, comments, source files and selection-tree paths, and the Revit Element ID of the instance itself (not the nested-family ID of the standard report), so Select by ID in Revit finds it. Reviewers can work in the report itself: in the HTML they change statuses, clash names and groups and save a reviewed copy; the Excel workbook is made for live review by several people at once on OneDrive, SharePoint or Teams, with editable columns for status, clash name, group, comment, assignee and reviewer, and a live summary by group and status. Reads only, never changes the model.",
+   "steps": [
+    "Click Faruk ClashReport 6000inator in the Tool Add-ins tab.",
+    "In the window (first picture below), tick the clash tests and statuses to export; the counts update as you choose.",
+    "Choose what to make: the HTML report with pictures, the Excel workbook for live review, both, or neither for a CSV only (much faster for thousands of clashes). Then choose where to save.",
+    "Share the HTML report, or put the workbook on OneDrive, SharePoint or Teams so everyone edits it at the same time (second picture). Changed cells turn yellow. Bring the reviewed file back into Navisworks with Clash Review Import.",
+    "Very large exports: Navisworks can make about 800 to 900 pictures per session. If the tool shows \"PICTURES PAUSED\", save, reopen Navisworks and run it again with the same choices and file name; finished pictures are kept."
+   ],
+   "images": [
+    {
+     "src": "assets/img/clashreport-2.webp",
+     "alt": "Faruk ClashReport 6000inator export window: clash tests, statuses and the HTML or Excel choice (clash test names blurred)"
+    },
+    {
+     "src": "assets/img/clashreport-excel-summary.webp",
+     "alt": "Review workbook in Excel: summary by group (scope) with the number of clashes and their status per group (clash test names blurred)"
+    },
+    {
+     "src": "assets/img/clashreport-excel-1.webp",
+     "alt": "Review workbook in Excel: one row per clash with picture and the blue columns reviewers edit: clash name, status, move to group, comment, assigned to and reviewed by (project details blurred)"
+    }
+   ],
+   "download": "navis"
+  },
+  {
+   "id": "reviewimport",
+   "name": "Clash Review Import",
+   "short": "Reviewer decisions back into Navisworks",
+   "platform": "Navisworks",
+   "tech": "C# · Navisworks API",
+   "status": "included",
+   "problem": "Reviewers' decisions come back in a report or spreadsheet, and someone has to type every status, response and regrouping back into Navisworks.",
+   "what": "Reads the reviewed HTML report or the shared Excel workbook and copies what reviewers changed onto the same clashes. A preview lists every change, Undo reverses it and a log is written.",
+   "impact": "Closes the review loop: decisions made outside Navisworks go back into the federated model in one step.",
+   "detail": "Brings a review back into the model: copies the statuses, clash names and groups a reviewer changed in the reviewed HTML report or the review workbook onto the same clashes, and from the workbook also the assignee and each new comment. Only what the reviewer changed is touched; a preview lists every change so you can untick any before applying, Edit > Undo reverses the import, and a log is written next to the file. Clashes are matched by their ID, then by the pair of Revit IDs, then by name, always within the same clash test. Changes the file, so save afterwards to keep it.",
+   "steps": [
+    "Open the NWF the report was made from and click Clash Review Import.",
+    "Pick the reviewed HTML (…_reviewed.html) or the review workbook (.xlsx); for a workbook on OneDrive or SharePoint, use the synced copy or download it first.",
+    "Check the preview (first picture below), untick anything you don't want and click Apply ticked. A summary shows what was changed and where the log is (second picture). Save the NWF to keep the changes."
+   ],
+   "images": [
+    {
+     "src": "assets/img/clashreview-import-1.webp",
+     "alt": "Clash Review Import preview: one clash changed by the reviewer, status Reviewed to Resolved, matched by clash ID (file and test names blurred)"
+    },
+    {
+     "src": "assets/img/clashreview-import-2.webp",
+     "alt": "Clash Review Import finished: statuses changed 1, nothing renamed, moved or skipped, with the Undo and save reminder (log path blurred)"
+    }
+   ],
+   "download": "navis"
+  },
+  {
+   "id": "groupclashes",
+   "name": "Group Existing Clashes",
+   "short": "Park existing clashes in one click",
+   "platform": "Navisworks",
+   "tech": "C# · Navisworks API",
+   "status": "included",
+   "problem": "When you take over a federated model with existing clash results, new clashes get lost among the old ones.",
+   "what": "For every clash test in the open file, puts all clashes into one group with the name and status you choose.",
+   "impact": "After the next run, anything New outside the group is a genuinely new clash to review.",
+   "detail": "Parks the clashes that already exist in a model: for every clash test it puts all clashes into one group with the name you type and the status you pick (New, Active, Reviewed, Approved or Resolved), replacing the existing groups. After the next run, only new clashes need review. Changes the file, so save a copy first.",
+   "steps": [
+    "Save a copy of your NWF/NWD, then click Group Existing Clashes in the Tool Add-ins tab.",
+    "Type the group name and pick the status for the existing clashes.",
+    "Every clash test gets one group with that name and status. Save the file to keep the change."
+   ],
+   "images": [],
+   "download": "navis"
+  },
+  {
+   "id": "clashstatus",
+   "name": "Clash Status Export / Import",
+   "short": "Carry approvals between files",
+   "platform": "Navisworks",
+   "tech": "C# · Navisworks API",
+   "status": "included",
+   "problem": "Clash statuses agreed in one file, such as approvals in a client's NWD, don't carry into your own NWF.",
+   "what": "Exports statuses to a .tsv and imports them into your file by matching each clash on its pair of Revit Element IDs, with a log.",
+   "impact": "Approvals are carried over instead of being re-entered clash by clash.",
+   "detail": "Carries clash statuses (for example Approved) from one file to another, such as from a client's NWD into your new NWF, by matching each clash on its pair of Revit Element IDs. Export writes a .tsv from the source file; Import reads it into your file (same models and tests, tests run) and writes a log next to it.",
+   "steps": [
+    "Open the source file (for example the client's NWD) and click Clash Status Export; save the .tsv file.",
+    "Open your own file with the same models and the same clash tests, and run the tests.",
+    "Click Clash Status Import and pick the .tsv. Matching clashes take the exported status; a log of what was matched is written next to the .tsv. Save the file to keep the change."
+   ],
+   "images": [],
+   "download": "navis"
+  },
+  {
+   "id": "curtainwall",
+   "name": "Curtain Wall Generator",
+   "short": "Parametric facade families (CPK Airport)",
+   "platform": "Revit",
+   "tech": "Revit plugin · parametric",
+   "status": "internal",
+   "problem": "Setting up curtain walls by hand on repetitive facade bays (CPK Airport, Poland).",
+   "what": "Loads manufacturer mullion profiles and generates the curtain wall family automatically.",
+   "impact": "Cut facade and roof clashes by ~20% and sped up setup on repetitive bays.",
+   "detail": "",
+   "steps": [],
+   "images": [],
+   "download": null,
+   "project": "cpk"
+  },
+  {
+   "id": "dynamo",
+   "name": "Dynamo Automation Library",
+   "short": "50+ Python tools for everyday BIM work",
+   "platform": "Dynamo",
+   "tech": "Dynamo · Python",
+   "status": "soon",
+   "problem": "Parameter, sheet, revision and DWG housekeeping repeats on every issue cycle, across several concurrent models.",
+   "what": "Parameter management, sheet and revision handling, DWG cleanup and Excel–Revit data exchange.",
+   "impact": "Saves several hours per issue cycle. On Al Uqda: cut parameter setup time by ~60% per building across 8 discipline models, and generates the site as layered floors so soil layers and levels are visible in the model.",
+   "detail": "",
+   "steps": [],
+   "images": [],
+   "download": null,
+   "project": "uqda"
+  }
+ ],
+ "navisBundle": {
+  "name": "Faruk BIM Tools (Navisworks)",
+  "desc": "One installer for the four Navisworks tools below. Setup lists the Navisworks versions found on your PC and installs the tools in Autodesk's standard plugin folder; they appear in the Tool Add-ins tab. Upgrading means running the newer setup over the old one, and it can be removed from Windows Settings > Apps. The tools run only on your PC: no internet connection, nothing is sent anywhere.",
+  "steps": [
+   "Close Navisworks and run FarukBIMTools_Setup_v1.4.2.exe (it asks for administrator rights, as it installs for all users of the PC).",
+   "Accept the terms of use and tick the Navisworks versions to install for; the versions found on your PC are ticked for you.",
+   "Start Navisworks. The tools are in the Tool Add-ins tab (no tab? right-click the ribbon > Show Tabs > Tool Add-ins). Hover over a button to see what it does.",
+   "To upgrade, run the newer setup; it replaces the old version. To remove, use Windows Settings > Apps > Faruk BIM Tools > Uninstall; your reports and models are not touched."
+  ],
+  "version": "1.4.2",
+  "file": "assets/downloads/FarukBIMTools_v1.4.2.zip",
+  "size": "1.6 MB",
+  "req": "Navisworks Manage 2020 to 2026 (64-bit), Windows 10 or 11, .NET Framework 4.8, administrator rights to install. In Navisworks 2020 to 2022 the report and workbook have no clash pictures (those versions have no API for them). Excel 2016 or newer, Microsoft 365 or Excel Online for the review workbook. Not for Navisworks Simulate or Freedom. The setup is not code-signed, so Windows SmartScreen may ask you to confirm (More info > Run anyway).",
+  "includes": "Setup (.exe) with its SHA-256 checksum, README, terms of use and third-party notices"
+ },
+ "toolsIntro": "Alongside project delivery I build in-house tools that take repetitive work out of modelling, documentation and coordination: Revit API (C#), Navisworks API and Dynamo (Python), developed with AI assistance (Claude). Released tools are free to use under simple terms of use.",
+ "approach": {
+  "lead": "Coordination is part of design. It decides how a design actually gets built, and whether it works.",
+  "themes": [
+   {
+    "no": "01",
+    "title": "Information management (ISO 19650)",
+    "text": "Pre- and Post-Appointment BEP, MIDP and TIDPs, CDE structure and permissions, and QA/QC gates auditing LOD, naming and data classification against the client EIR at every issue.",
+    "eg": "On Al Uqda, 4 buildings approved Code A and the rest Code B, with no rejections; COBie generation and delivery on SSDL.",
+    "project": "uqda"
+   },
+   {
+    "no": "02",
+    "title": "Clash detection",
+    "text": "The clash workflow end to end: clash matrix, detection cycles, clash dashboards and weekly resolution sessions with discipline leads, reported into progress and client meetings.",
+    "eg": "On CPK Airport, my curtain wall plugin helped cut facade and roof clashes by ~20%.",
+    "project": "cpk"
+   },
+   {
+    "no": "03",
+    "title": "Federated models",
+    "text": "I own the federation strategy and the federated model across architecture, structure and MEP through each IFC issue.",
+    "eg": "106 federated models across 18 buildings on Al Uqda Phase 4 for PWA; model federation across 2 design teams on Palm Jebel Ali.",
+    "project": "uqda"
+   },
+   {
+    "no": "04",
+    "title": "4D / 5D",
+    "text": "4D sequencing linking the construction programme to the federated model, and 5D quantity extraction feeding cost packages.",
+    "eg": "10 cost packages with model-to-commercial variance under 3%.",
+    "project": "ssdl"
+   },
+   {
+    "no": "05",
+    "title": "Standards, templates & families",
+    "text": "Revit templates, view standards, project parameters and families from my own Revit library, set up so teams start right and models stay consistent.",
+    "eg": "[Placeholder: add a template / standards example or screenshot]",
+    "project": null
+   },
+   {
+    "no": "06",
+    "title": "Team leadership",
+    "text": "I trained and mentored 20+ designers in Revit and Dynamo workflows, reducing repeat support requests by 20%, and trained 5 team members to competent Dynamo users at Walter AEC.",
+    "eg": "Executive-level BIM reporting to client leadership on OSE, Qiddiya.",
+    "project": "ose"
+   }
+  ]
+ },
+ "experience": [
+  {
+   "id": "fdp",
+   "from": "Nov 2025",
+   "to": "present",
+   "start": 2025.85,
+   "end": null,
+   "title": "BIM Architectural Coordinator (BIM Lead – Architecture & Structure)",
+   "org": "Focus Design Partners",
+   "place": "Doha, Qatar",
+   "points": [
+    "Lead BIM delivery and the federated model across architecture, structure and MEP through each IFC issue.",
+    "Author the Pre- and Post-Appointment BEP, MIDP and TIDPs; own CDE structure and QA/QC gates against ISO 19650 and the PWA EIR.",
+    "Run the clash workflow end to end and report into progress and client meetings.",
+    "4D sequencing and 5D quantity extraction feeding 10 cost packages, with model-to-commercial variance under 3%.",
+    "Built multiple Revit and Navisworks plugins and 50+ Dynamo tools; trained 20+ designers; supply families and templates from my own Revit library."
+   ],
+   "projects": [
+    "uqda",
+    "karaana",
+    "ssdl",
+    "envlab",
+    "nmdc",
+    "ose"
+   ]
+  },
+  {
+   "id": "walter",
+   "from": "May 2025",
+   "to": "Nov 2025",
+   "start": 2025.35,
+   "end": 2025.85,
+   "title": "BIM Consultant (contract)",
+   "org": "Walter AEC",
+   "place": "Sarajevo, Bosnia & Herzegovina",
+   "points": [
+    "CPK Airport, Poland, for Foster + Partners: ~10-person team embedded with ~10 F+P staff; facade and roof coordination and federated model audits.",
+    "Parametric curtain wall plugin that cut facade and roof clashes by ~20%; helped develop the concept and prototype of the practice's first AI-assisted Revit plugin.",
+    "Introduced Dynamo automation for annotation and routine modelling; trained 5 team members in Dynamo."
+   ],
+   "projects": [
+    "cpk"
+   ]
+  },
+  {
+   "id": "studioi",
+   "from": "Mar 2023",
+   "to": "May 2025",
+   "start": 2023.17,
+   "end": 2025.35,
+   "title": "Architect / BIM Coordinator",
+   "org": "Studio I (~70-person practice)",
+   "place": "Sarajevo, Bosnia & Herzegovina",
+   "points": [
+    "BIM coordination and technical documentation for a UAE and KSA portfolio, working directly with Dubai-based client and consultant teams.",
+    "Cleared authority comments across all submissions by checking documentation against local regulations before issue."
+   ],
+   "projects": [
+    "ghaf",
+    "pja",
+    "meryam",
+    "amaala",
+    "khalifa"
+   ]
+  },
+  {
+   "id": "tekton",
+   "from": "Oct 2019",
+   "to": "Oct 2022",
+   "start": 2019.75,
+   "end": 2022.8,
+   "title": "Project Designer",
+   "org": "Tekton Studio",
+   "place": "Sarajevo, Bosnia & Herzegovina",
+   "points": [
+    "Designed a ~400 m² private villa from concept to detailed design as sole architect, including client liaison and permit documentation.",
+    "Technical documentation for a ~2,000 m² mixed-use development (two residential buildings on a shared commercial and parking podium); secured permit approval."
+   ],
+   "projects": [
+    "vrace",
+    "breka",
+    "bjelasnica"
+   ]
+  }
+ ],
+ "skills": [
+  [
+   "Information management",
+   [
+    "ISO 19650",
+    "BEP",
+    "MIDP / TIDP",
+    "EIR compliance",
+    "CDE & QA/QC",
+    "IFC delivery",
+    "COBie"
+   ]
+  ],
+  [
+   "Coordination",
+   [
+    "Federated models",
+    "Clash detection",
+    "Clash dashboards",
+    "4D sequencing",
+    "5D quantities"
+   ]
+  ],
+  [
+   "Software",
+   [
+    "Revit",
+    "Navisworks Manage",
+    "AutoCAD",
+    "Autodesk Forma",
+    "BIM 360 / ACC",
+    "SketchUp",
+    "Twinmotion",
+    "Own Revit family library & templates"
+   ]
+  ],
+  [
+   "Development",
+   [
+    "Revit API (C#)",
+    "Dynamo (Python)",
+    "Visual Studio",
+    "Git",
+    "AI-assisted development (Claude)"
+   ]
+  ]
+ ],
+ "languages": [
+  [
+   "English",
+   "Fluent"
+  ],
+  [
+   "Bosnian / Croatian / Serbian",
+   "Native"
+  ],
+  [
+   "German",
+   "Basic"
+  ]
+ ],
+ "education": [
+  [
+   "Master of Architecture (M.Arch)",
+   "Faculty of Architecture, University of Sarajevo · 2020–2023"
+  ],
+  [
+   "Bachelor of Architecture (B.Arch)",
+   "Faculty of Architecture, University of Sarajevo · 2014–2019"
+  ]
+ ],
+ "registrations": [
+  [
+   "UPDA (MME), Qatar",
+   "Registration in progress"
+  ]
+ ],
+ "about": {
+  "paras": [
+   "My goal has always been architecture. I moved into BIM coordination on purpose, to learn how a building really comes together: how structure, MEP and vertical transport claim their space, and how information is coordinated before the other disciplines arrive.",
+   "That's why I now design with ceiling zones, shaft and core sizes and structural depths in mind from the first sketch, not after the first clash. I have led design from concept to schematic as Senior Architect / Designer on Khalifa City Residential (Abu Dhabi, 5-person team) and taken MAF Ghaf Woods (Dubai) from concept to IFC.",
+   "I trained as an architect (B.Arch and M.Arch, University of Sarajevo) and started in practice in Bosnia & Herzegovina, then worked on UAE and Saudi projects for Dubai-based clients before moving to Doha."
+  ],
+  "thesis": "thesis"
+ },
+ "contact": {
+  "phone": "+974 5180 9879",
+  "phoneHref": "tel:+97451809879",
+  "email": "ajanovic.faruk@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/faruk-ajanovic-a47402177",
+  "linkedinLabel": "linkedin.com/in/faruk-ajanovic-a47402177",
+  "location": "Doha, Qatar · open to relocation to the UAE",
+  "freelance": "Have a repetitive task in Revit or Navisworks? Send a short description of the workflow, the software versions you use and, if possible, a sample file. I'll reply with a proposal and timeline."
+ }
+}
