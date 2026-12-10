@@ -36,7 +36,7 @@
   {
    "id": "tools",
    "label": "BIM Tools & Automation",
-   "preview": "9 tools · 3 free downloads · Revit, Navisworks, Dynamo",
+   "preview": "9 tools · 4 free downloads · Revit, Navisworks, Dynamo",
    "cover": "assets/img/clashreport-excel-summary.webp",
    "coverIsFile": true
   },
@@ -1808,18 +1808,270 @@
   {
    "id": "dynamo",
    "name": "Dynamo Automation Library",
-   "short": "50+ Python tools for everyday BIM work",
+   "short": "45 Dynamo Player scripts for everyday BIM work",
    "platform": "Dynamo",
-   "tech": "Dynamo · Python",
-   "status": "soon",
+   "tech": "Python (IronPython2)",
+   "status": "available",
    "problem": "Parameter, sheet, revision and DWG housekeeping repeats on every issue cycle, across several concurrent models.",
-   "what": "Parameter management, sheet and revision handling, DWG cleanup and Excel–Revit data exchange.",
+   "what": "Builds on linked models (ceilings, finishes, walls, railings), copies views and templates between models, manages parameters and sheet numbers, cleans models and runs QA reports to Excel. Most run from Dynamo Player with pop-up dialogs.",
    "impact": "Saves several hours per issue cycle. On Al Uqda: cut parameter setup time by ~60% per building across 8 discipline models, and generates the site as layered floors so soil layers and levels are visible in the model.",
    "detail": "",
    "steps": [],
    "images": [],
-   "download": null,
-   "project": "uqda"
+   "download": {
+    "name": "Dynamo Scripts",
+    "version": "1.0",
+    "file": "assets/downloads/FarukDynamoScripts_v1.0.zip",
+    "size": "262 KB",
+    "req": "Revit 2022 or newer with Dynamo 2.12+. Most scripts use IronPython2: in Revit 2023+ install the free DynamoIronPython2.7 package from the Dynamo Package Manager first. Work on a copy of the model.",
+    "includes": "45 scripts in 9 folders, README with a one-line description of each, terms of use"
+   },
+   "project": "uqda",
+   "scripts": [
+    {
+     "title": "Linked models: build on top of them",
+     "folder": "01_Linked_Elements",
+     "items": [
+      {
+       "name": "Ceiling_Under_Linked_Slab.dyn",
+       "desc": "Pick linked slabs: creates ceilings tight under the soffit, one per flat or sloped plane, with openings filled."
+      },
+      {
+       "name": "Finish_On_Linked_Wall_Or_Slab.dyn",
+       "desc": "Pick linked walls or floors: creates a finish floor (e.g. 3 mm epoxy) on top, following outline, openings and slope."
+      },
+      {
+       "name": "Floor_On_Linked_Wall_Top.dyn",
+       "desc": "Pick linked walls: creates a finish floor on top of each wall, following its outline and sloped top."
+      },
+      {
+       "name": "Fit_Wall_Between_Floor_And_Ceiling.dyn",
+       "desc": "Pick walls: the bottom follows the floor below and the top follows the ceiling above (profile edit, same walls)."
+      },
+      {
+       "name": "Wall_From_Floor_To_Ceiling.dyn",
+       "desc": "Pick a floor (host or linked): creates walls along its outer edge, standing on the floor and reaching the ceilings above."
+      },
+      {
+       "name": "Railing_On_Floor.dyn",
+       "desc": "Click the host floor and the linked walls: places one continuous railing per row of walls on their centre line."
+      },
+      {
+       "name": "Linked_Files_Schedule.dyn",
+       "desc": "Lists every linked file (RVT, IFC, CAD, NWC/NWD, point clouds) with status, instances and pinning, saved to CSV."
+      }
+     ]
+    },
+    {
+     "title": "Views & 2D",
+     "folder": "02_Views_and_2D",
+     "items": [
+      {
+       "name": "Copy_Views_Between_Files.dyn",
+       "desc": "Copies plans, sections and elevations between two open models, including dimensions, text and detail items."
+      },
+      {
+       "name": "Copy_Section_Views_Between_Files.dyn",
+       "desc": "Copies picked section views between two open models in their correct position."
+      },
+      {
+       "name": "Copy_View_Templates_Between_Files.dyn",
+       "desc": "Copies picked view templates from one open model to another."
+      },
+      {
+       "name": "Ramp_Graphical_Representation.dyn",
+       "desc": "Draws the slope triangles on a selected ramp or sloped floor as detail lines, at the angle you set."
+      },
+      {
+       "name": "RampFloor_SlopeTriangles_PythonNode.py",
+       "desc": "The Python code of the ramp script, to paste into your own graph."
+      }
+     ]
+    },
+    {
+     "title": "Coordinates",
+     "folder": "03_Coordinates",
+     "items": [
+      {
+       "name": "Link_To_Shared_Position.dyn",
+       "desc": "Lists links that are not on shared coordinates and moves a picked one into its shared position after confirmation."
+      },
+      {
+       "name": "Populate_Coordinates_From_Family.dyn",
+       "desc": "Reads the shared coordinates of a chosen point family and writes Northing, Easting and Elevation into its parameters."
+      }
+     ]
+    },
+    {
+     "title": "Sheets: find & replace",
+     "folder": "04_Sheets_Find_Replace",
+     "items": [
+      {
+       "name": "SheetNumberReplace.dyn",
+       "desc": "Find and replace in sheet numbers, only on sheets whose name contains AUTHORITY DRAWINGS, with a preview."
+      },
+      {
+       "name": "SheetNumberReplaceWithFilter.dyn",
+       "desc": "Find and replace in sheet numbers, filtered by a sheet-name keyword you type, with a preview."
+      },
+      {
+       "name": "SheetParamReplace.dyn",
+       "desc": "Find and replace in any sheet parameter, filtered by a sheet-name keyword, with a preview."
+      },
+      {
+       "name": "SheetNumbers_FindAndReplace.dyn",
+       "desc": "Node-based version: find and replace text in one parameter across a category."
+      }
+     ]
+    },
+    {
+     "title": "Parameters",
+     "folder": "05_Parameters",
+     "items": [
+      {
+       "name": "Combine_Parameters.dyn",
+       "desc": "Combines several parameter values into one text parameter, with your separator, in 5 short pop-up steps."
+      },
+      {
+       "name": "Copy_Parameter_Values.dyn",
+       "desc": "Copies one parameter value into another (instance or type) for the ticked categories."
+      },
+      {
+       "name": "Parameter_Copier.dyn",
+       "desc": "Copies values Type to Instance or Instance to Type for elements visible in the active view."
+      },
+      {
+       "name": "ParameterCleaner.dyn",
+       "desc": "Clears the value of a named parameter across a category."
+      },
+      {
+       "name": "ElementSequence.dyn",
+       "desc": "Numbers elements by Type Mark group across the selected categories."
+      },
+      {
+       "name": "Parameter_Sequencer.dyn",
+       "desc": "Sequential 3-digit numbering (001, 002 ...) per category into any writable parameter (Mark by default)."
+      }
+     ]
+    },
+    {
+     "title": "Shared parameters",
+     "folder": "06_Shared_Parameters",
+     "items": [
+      {
+       "name": "Batch_Bind_Shared_Parameters.dyn",
+       "desc": "Binds many shared parameters at once: pick file, group, parameters, categories and type or instance."
+      }
+     ]
+    },
+    {
+     "title": "Rooms & geometry",
+     "folder": "07_Rooms_and_Geometry",
+     "items": [
+      {
+       "name": "Room_Numbering_By_Level.dyn",
+       "desc": "Renumbers rooms level by level, left to right, as overall prefix + level prefix + number."
+      },
+      {
+       "name": "JoinGeometry_ByCategory.dyn",
+       "desc": "Pick two model categories from dropdowns: joins all intersecting geometry between them."
+      }
+     ]
+    },
+    {
+     "title": "Model cleanup",
+     "folder": "08_Model_Cleanup",
+     "items": [
+      {
+       "name": "UnusedTypes.dyn",
+       "desc": "Finds family and system types with zero instances and deletes the ticked ones."
+      },
+      {
+       "name": "UnplacedViews.dyn",
+       "desc": "Lists views that are not on any sheet and deletes the ticked ones."
+      },
+      {
+       "name": "DWGManager.dyn",
+       "desc": "Lists all linked and imported DWGs with a checklist to delete all their placements."
+      },
+      {
+       "name": "Purge_Empty_Project_Parameters.dyn",
+       "desc": "Finds project parameters with no value on any element and removes the ticked ones."
+      },
+      {
+       "name": "CopyViewsBetweenModels.dyn",
+       "desc": "Copies views with their annotations, dimensions and detail items between models; detaches templates."
+      }
+     ]
+    },
+    {
+     "title": "QA reports",
+     "folder": "09_QA_Reports",
+     "items": [
+      {
+       "name": "QA_Report_Hub.dyn",
+       "desc": "Runs the ticked QA checks (naming, materials, in-place, hidden, images, DWG, duplicates, parameters, project info) into one Excel workbook."
+      },
+      {
+       "name": "Naming_Convention_Compliance.dyn",
+       "desc": "Checks type names against a PREFIX_Category_Name rule and lists the reason for every failure. Set your own prefix."
+      },
+      {
+       "name": "Duplicate_Mark_Checker.dyn",
+       "desc": "Lists elements that share the same Mark within a category."
+      },
+      {
+       "name": "Duplicate_Type_Mark_Checker.dyn",
+       "desc": "Lists types that share the same Type Mark."
+      },
+      {
+       "name": "Duplicate_Family_Type_Checker.dyn",
+       "desc": "Lists duplicate Family : Type names in the model."
+      },
+      {
+       "name": "Model_InPlace_Element_Report.dyn",
+       "desc": "Lists every in-place family in any category."
+      },
+      {
+       "name": "Hidden_Elements_Report.dyn",
+       "desc": "Checks all views for elements hidden with Hide in View and lists them in Excel."
+      },
+      {
+       "name": "Element_Material_Report.dyn",
+       "desc": "Exports all elements by Category > Family > Type with their layer materials to Excel."
+      },
+      {
+       "name": "Image_Report.dyn",
+       "desc": "Lists every linked and imported image, including broken links."
+      },
+      {
+       "name": "DWG_Report.dyn",
+       "desc": "Lists every linked and imported DWG with its status and where it is placed."
+      },
+      {
+       "name": "Annotation_Element_Report.dyn",
+       "desc": "Counts annotation elements (text, dimensions, filled and masking regions) across the project."
+      },
+      {
+       "name": "Views_Without_View_Template.dyn",
+       "desc": "Lists views placed on sheets that have no view template, saved to CSV."
+      },
+      {
+       "name": "Pin_Manager.dyn",
+       "desc": "Pins links, CAD, grids, levels, base points and scope boxes; can move grids and levels to a chosen workset."
+      }
+     ]
+    }
+   ],
+   "scriptsPrivate": {
+    "title": "Project-specific (Al Uqda) · not in the download",
+    "items": [
+     "Project Information presets: fill client, project and COBie fields from an editable preset (4 scripts)",
+     "Project setup: project information, imported-layer colour and title block Yes/No switches in one run",
+     "Add Revision to landing-page sheets with preset revision values",
+     "Number Revit Links: writes 01, 02 ... into the Mark of every link, in file-name order"
+    ]
+   }
   }
  ],
  "navisBundle": {

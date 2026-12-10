@@ -198,7 +198,7 @@
     var plats = PLATFORMS.filter(function (x) { return !p || x.toLowerCase() === p; });
     var chip = function (val, label) { return '<a class="chip" href="#/tools' + (val ? '?p=' + val : '') + '" aria-current="' + (p === val) + '">' + esc(label) + '</a>'; };
     var h = '<div class="view__inner">' + back('#/', 'Overview') +
-      '<div class="view-head"><div><p class="kicker">' + D.tools.length + ' tools · 3 free downloads</p><h1 tabindex="-1">BIM Tools &amp; Automation</h1></div>' +
+      '<div class="view-head"><div><p class="kicker">' + D.tools.length + ' tools · ' + D.tools.reduce(function (a, t) { var f = t.download === 'navis' ? D.navisBundle.file : t.download && t.download.file; if (f && a.indexOf(f) < 0) a.push(f); return a; }, []).length + ' free downloads</p><h1 tabindex="-1">BIM Tools &amp; Automation</h1></div>' +
       '<div class="chips" role="group" aria-label="Filter tools">' + chip('', 'All') + PLATFORMS.map(function (x) { return chip(x.toLowerCase(), x); }).join('') + '</div></div>' +
       '<p class="muted" style="max-width:80ch">' + esc(D.toolsIntro) + '</p>' +
       plats.map(function (pl) {
@@ -222,6 +222,7 @@
     var dl = t.download === 'navis' ? D.navisBundle : t.download;
     var tabs = [{ id: 'overview', label: 'Overview' }];
     if (t.steps.length) tabs.push({ id: 'how', label: 'How it works' });
+    if (t.scripts) tabs.push({ id: 'scripts', label: 'Scripts', n: t.scripts.reduce(function (a, g) { return a + g.items.length; }, 0) });
     if (t.images.length) tabs.push({ id: 'screens', label: 'Screenshots', n: t.images.length });
     if (dl) tabs.push({ id: 'download', label: 'Download' });
     var tab = tabs.some(function (x) { return x.id === r.tab; }) ? r.tab : 'overview';
@@ -229,6 +230,12 @@
     if (tab !== 'screens') images = images.slice(0, 1);
     var body = '';
     if (tab === 'how') body = '<h2>How it works</h2><ol>' + t.steps.map(function (s) { return '<li>' + fmt(s) + '</li>'; }).join('') + '</ol>';
+    else if (tab === 'scripts') body = t.scripts.map(function (g) {
+        return '<h2 class="scripts__h">' + esc(g.title) + ' · ' + g.items.length + '</h2><dl class="scripts">' +
+          g.items.map(function (it) { return '<dt>' + esc(it.name.replace(/\.(dyn|py)$/, '').replace(/_/g, ' ')) + '</dt><dd>' + esc(it.desc) + '</dd>'; }).join('') + '</dl>';
+      }).join('') + (t.scriptsPrivate ? '<h2 class="scripts__h">' + esc(t.scriptsPrivate.title) + '</h2><ul class="scripts__private">' +
+        t.scriptsPrivate.items.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '') +
+      (dl ? '<p style="margin-top:18px"><a class="btn" href="#/tools/' + t.id + '/download">Download all (' + esc(dl.size) + ')</a></p>' : '');
     else if (tab === 'download') body = '<h2>' + esc(dl.name || t.name) + (dl.version ? ' · v' + esc(dl.version) : '') + '</h2>' +
       (t.download === 'navis' ? '<p class="muted">This tool comes in one installer with the other Navisworks tools.</p>' : '') + termsBox() +
       '<p><a class="btn dl-btn" aria-disabled="true" data-file="' + esc(dl.file) + '" role="link">Download (' + esc(dl.size) + ')</a></p>' +
