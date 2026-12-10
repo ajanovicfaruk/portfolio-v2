@@ -181,16 +181,17 @@
   }
 
   /* Tools */
-  var STATUS = { available: 'Free download', included: 'Free download · in the Faruk BIM Tools installer', dev: 'In development', internal: 'Built on CPK Airport · not released', soon: 'Script list coming soon' };
+  var STATUS = { available: 'Free download', included: 'Free download · part of Faruk BIM Tools', dev: 'In development', internal: 'Built on CPK Airport · not released', soon: 'Script list coming soon' };
   var PLATFORMS = ['Navisworks', 'Revit', 'Dynamo'];
+  function bundleOf(t) { return t.download === 'navis' ? D.navisBundle : t.download === 'revit' ? D.revitBundle : null; }
   function toolCard(t) {
     var cover = t.images[0];
     if (cover) {
       return '<a class="card" href="#/tools/' + t.id + '" data-grow data-id="' + t.id + '">' + img(cover.src, cover.alt) +
-        '<span class="card__tag">' + esc(t.platform) + '</span><span class="card__body"><h3>' + esc(t.name) + '</h3>' +
+        '<span class="card__tag">' + esc(t.platform) + (bundleOf(t) ? ' · Faruk BIM Tools' : '') + '</span><span class="card__body"><h3>' + esc(t.name) + '</h3>' +
         '<span class="card__peek"><div><dl><dt>Does</dt><dd>' + esc(t.short) + '</dd><dt>Status</dt><dd>' + esc(STATUS[t.status]) + '</dd></dl></div></span></span></a>';
     }
-    return '<a class="card card--text" href="#/tools/' + t.id + '" data-grow data-id="' + t.id + '"><span class="card__tag">' + esc(t.platform) + '</span>' +
+    return '<a class="card card--text" href="#/tools/' + t.id + '" data-grow data-id="' + t.id + '"><span class="card__tag">' + esc(t.platform) + (bundleOf(t) ? ' · Faruk BIM Tools' : '') + '</span>' +
       '<span class="card__body"><h3>' + esc(t.name) + '</h3><p>' + esc(t.short) + '</p><span class="status">' + esc(STATUS[t.status]) + '</span></span></a>';
   }
   function tools(r) {
@@ -198,7 +199,7 @@
     var plats = PLATFORMS.filter(function (x) { return !p || x.toLowerCase() === p; });
     var chip = function (val, label) { return '<a class="chip" href="#/tools' + (val ? '?p=' + val : '') + '" aria-current="' + (p === val) + '">' + esc(label) + '</a>'; };
     var h = '<div class="view__inner">' + back('#/', 'Overview') +
-      '<div class="view-head"><div><p class="kicker">' + D.tools.length + ' tools · ' + D.tools.reduce(function (a, t) { var f = t.download === 'navis' ? D.navisBundle.file : t.download && t.download.file; if (f && a.indexOf(f) < 0) a.push(f); return a; }, []).length + ' free downloads</p><h1 tabindex="-1">BIM Tools &amp; Automation</h1></div>' +
+      '<div class="view-head"><div><p class="kicker">' + D.tools.length + ' tools · ' + D.tools.reduce(function (a, t) { var f = bundleOf(t) ? bundleOf(t).file : t.download && t.download.file; if (f && a.indexOf(f) < 0) a.push(f); return a; }, []).length + ' free downloads</p><h1 tabindex="-1">BIM Tools &amp; Automation</h1></div>' +
       '<div class="chips" role="group" aria-label="Filter tools">' + chip('', 'All') + PLATFORMS.map(function (x) { return chip(x.toLowerCase(), x); }).join('') + '</div></div>' +
       '<p class="muted" style="max-width:80ch">' + esc(D.toolsIntro) + '</p>' +
       plats.map(function (pl) {
@@ -219,7 +220,7 @@
   function tool(r) {
     var t = byId(D.tools, r.item);
     if (!t) return notFound();
-    var dl = t.download === 'navis' ? D.navisBundle : t.download;
+    var dl = bundleOf(t) || t.download;
     var tabs = [{ id: 'overview', label: 'Overview' }];
     if (t.steps.length) tabs.push({ id: 'how', label: 'How it works' });
     if (t.scripts) tabs.push({ id: 'scripts', label: 'Scripts', n: t.scripts.reduce(function (a, g) { return a + g.items.length; }, 0) });
@@ -243,7 +244,7 @@
         t.scriptsPrivate.items.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></section>' : '') + '</div></div>';
     }
     else if (tab === 'download') body = '<h2>' + esc(dl.name || t.name) + (dl.version ? ' · v' + esc(dl.version) : '') + '</h2>' +
-      (t.download === 'navis' ? '<p class="muted">This tool comes in one installer with the other Navisworks tools.</p>' : '') + termsBox() +
+      (bundleOf(t) ? '<p class="muted">This tool comes in one installer with the other ' + esc(t.platform) + ' tools of Faruk BIM Tools' + (t.download === 'revit' ? '; in setup you tick which tools you want' : '') + '.</p>' : '') + termsBox() +
       '<p><a class="btn dl-btn" aria-disabled="true" data-file="' + esc(dl.file) + '" role="link">Download (' + esc(dl.size) + ')</a></p>' +
       '<dl class="spec"><dt>Requirements</dt><dd>' + esc(dl.req) + '</dd><dt>Includes</dt><dd>' + esc(dl.includes) + '</dd></dl>';
     else body = '<dl class="spec"><dt>Problem</dt><dd>' + esc(t.problem) + '</dd><dt>What it does</dt><dd>' + esc(t.what) + '</dd><dt>Impact</dt><dd>' + esc(t.impact) + '</dd></dl>' +

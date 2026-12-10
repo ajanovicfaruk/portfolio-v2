@@ -36,7 +36,7 @@
   {
    "id": "tools",
    "label": "BIM Tools & Automation",
-   "preview": "9 tools · 4 free downloads · Revit, Navisworks, Dynamo",
+   "preview": "10 tools · 4 free downloads · Revit, Navisworks, Dynamo",
    "cover": "assets/img/clashreport-excel-summary.webp",
    "coverIsFile": true
   },
@@ -1697,9 +1697,9 @@
    "tech": "C# · Navisworks API",
    "status": "included",
    "problem": "Navisworks' default clash report is hard to read for reviewers outside the BIM team.",
-   "what": "Exports an HTML report with a picture per clash and/or an Excel workbook, organised by clash test and clash group. Each clash shows status, distance, location, assignee, comments, source files and the Revit Element ID of the instance itself. The workbook is made for live review by several people at once on OneDrive, SharePoint or Teams.",
+   "what": "Exports an HTML report with a picture per clash and/or an Excel workbook, organised by clash test and clash group. Each clash shows status, distance, location, assignee, comments, source files and the Revit Element ID of the instance itself. The workbook is made for live review by several people at once on OneDrive, SharePoint or Teams. Each export also shows progress against the previous report, with charts.",
    "impact": "Reviewers and modellers who don't use Navisworks can check their clashes, set a status and respond without learning the software.",
-   "detail": "Exports Clash Detective results as an HTML report with a picture per clash and/or an Excel workbook (a CSV-only export is still there for very large jobs), organised by clash test and clash group (whose scope). Each clash shows its name, status, distance, location, description, assignee, comments, source files and selection-tree paths, and the Revit Element ID of the instance itself (not the nested-family ID of the standard report), so Select by ID in Revit finds it. Reviewers can work in the report itself: in the HTML they change statuses, clash names and groups and save a reviewed copy; the Excel workbook is made for live review by several people at once on OneDrive, SharePoint or Teams, with editable columns for status, clash name, group, comment, assignee and reviewer, and a live summary by group and status. Reads only, never changes the model.",
+   "detail": "Exports Clash Detective results as an HTML report with a picture per clash and/or an Excel workbook (a CSV-only export is still there for very large jobs), organised by clash test and clash group (whose scope). Each clash shows its name, status, distance, location, description, assignee, comments, source files and selection-tree paths, and the Revit Element ID of the instance itself (not the nested-family ID of the standard report), so Select by ID in Revit finds it. Reviewers can work in the report itself: in the HTML they change statuses, clash names and groups and save a reviewed copy; the Excel workbook is made for live review by several people at once on OneDrive, SharePoint or Teams, with editable columns for status, clash name, group, comment, assignee and reviewer, and a live summary by group and status. Reads only, never changes the model. Every export also tracks progress against the previous report: resolved, new, still open and approved clashes in total and per group, a \"last report vs this report\" comparison (for example 67 open last time, 99 now, +48%), and charts in both the HTML and a locked Progress tab in Excel. Clashes are followed by their ID, so renamed clashes are still recognised.",
    "steps": [
     "Click Faruk ClashReport 6000inator in the Tool Add-ins tab.",
     "In the window (first picture below), tick the clash tests and statuses to export; the counts update as you choose.",
@@ -1733,7 +1733,7 @@
    "problem": "Reviewers' decisions come back in a report or spreadsheet, and someone has to type every status, response and regrouping back into Navisworks.",
    "what": "Reads the reviewed HTML report or the shared Excel workbook and copies what reviewers changed onto the same clashes. A preview lists every change, Undo reverses it and a log is written.",
    "impact": "Closes the review loop: decisions made outside Navisworks go back into the federated model in one step.",
-   "detail": "Brings a review back into the model: copies the statuses, clash names and groups a reviewer changed in the reviewed HTML report or the review workbook onto the same clashes, and from the workbook also the assignee and each new comment. Only what the reviewer changed is touched; a preview lists every change so you can untick any before applying, Edit > Undo reverses the import, and a log is written next to the file. Clashes are matched by their ID, then by the pair of Revit IDs, then by name, always within the same clash test. Changes the file, so save afterwards to keep it.",
+   "detail": "Brings a review back into the model: copies the statuses, clash names and groups a reviewer changed in the reviewed HTML report or the review workbook onto the same clashes, and from the workbook also the assignee and each new comment. Only what the reviewer changed is touched; a preview lists every change so you can untick any before applying, Edit > Undo reverses the import, and a log is written next to the file. Clashes are matched by their ID, then by the pair of Revit IDs, then by name, always within the same clash test. A reviewer's comment or response in the workbook also becomes the new clash name, so the agreed action is visible in Navisworks. Changes the file, so save afterwards to keep it.",
    "steps": [
     "Open the NWF the report was made from and click Clash Review Import.",
     "Pick the reviewed HTML (…_reviewed.html) or the review workbook (.xlsx); for a workbook on OneDrive or SharePoint, use the synced copy or download it first.",
@@ -1785,6 +1785,25 @@
     "Open the source file (for example the client's NWD) and click Clash Status Export; save the .tsv file.",
     "Open your own file with the same models and the same clash tests, and run the tests.",
     "Click Clash Status Import and pick the .tsv. Matching clashes take the exported status; a log of what was matched is written next to the .tsv. Save the file to keep the change."
+   ],
+   "images": [],
+   "download": "navis"
+  },
+  {
+   "id": "exportviewpoints",
+   "name": "Export Viewpoints",
+   "short": "Saved viewpoints to one Excel workbook",
+   "platform": "Navisworks",
+   "tech": "C# · Navisworks API",
+   "status": "included",
+   "problem": "Sharing coordination viewpoints with people who don't use Navisworks means taking and pasting screenshots one by one.",
+   "what": "Exports the saved viewpoints to one Excel workbook: a picture of every viewpoint, with its name as the header and its comments as the description, plus a contents list with links.",
+   "impact": "A coordination issue list or meeting pack straight from the model, ready to print one viewpoint per page.",
+   "detail": "Each viewpoint is shown as if you clicked it (camera, section box, hidden items, colour overrides, redlines). Folders from the Saved Viewpoints window become headings in the contents list; click a name to jump to the picture and \"Back to contents\" to return. Prints one viewpoint per page, landscape. Reads only, never changes the model.",
+   "steps": [
+    "Click Export Viewpoints in the Tool Add-ins tab.",
+    "Tick the viewpoints (all are ticked; folders as in the Saved Viewpoints window) and pick the picture size.",
+    "Click Export, choose the folder and file name: the workbook is ready to share or print."
    ],
    "images": [],
    "download": "navis"
@@ -2076,17 +2095,17 @@
  ],
  "navisBundle": {
   "name": "Faruk BIM Tools (Navisworks)",
-  "desc": "One installer for the four Navisworks tools below. Setup lists the Navisworks versions found on your PC and installs the tools in Autodesk's standard plugin folder; they appear in the Tool Add-ins tab. Upgrading means running the newer setup over the old one, and it can be removed from Windows Settings > Apps. The tools run only on your PC: no internet connection, nothing is sent anywhere.",
+  "desc": "One installer for the five Navisworks tools below. Setup lists the Navisworks versions found on your PC and installs the tools in Autodesk's standard plugin folder; they appear in the Tool Add-ins tab. Upgrading means running the newer setup over the old one, and it can be removed from Windows Settings > Apps. The tools run only on your PC: no internet connection, nothing is sent anywhere.",
   "steps": [
-   "Close Navisworks and run FarukBIMTools_Setup_v1.4.2.exe (it asks for administrator rights, as it installs for all users of the PC).",
+   "Close Navisworks and run FarukBIMTools_Setup_v1.8.1.exe (it asks for administrator rights, as it installs for all users of the PC).",
    "Accept the terms of use and tick the Navisworks versions to install for; the versions found on your PC are ticked for you.",
    "Start Navisworks. The tools are in the Tool Add-ins tab (no tab? right-click the ribbon > Show Tabs > Tool Add-ins). Hover over a button to see what it does.",
    "To upgrade, run the newer setup; it replaces the old version. To remove, use Windows Settings > Apps > Faruk BIM Tools > Uninstall; your reports and models are not touched."
   ],
-  "version": "1.4.2",
-  "file": "assets/downloads/FarukBIMTools_v1.4.2.zip",
+  "version": "1.8.1",
+  "file": "assets/downloads/FarukBIMTools_v1.8.1.zip",
   "size": "1.6 MB",
-  "req": "Navisworks Manage 2020 to 2026 (64-bit), Windows 10 or 11, .NET Framework 4.8, administrator rights to install. In Navisworks 2020 to 2022 the report and workbook have no clash pictures (those versions have no API for them). Excel 2016 or newer, Microsoft 365 or Excel Online for the review workbook. Not for Navisworks Simulate or Freedom. The setup is not code-signed, so Windows SmartScreen may ask you to confirm (More info > Run anyway).",
+  "req": "Navisworks Manage 2020 to 2026 (64-bit), Windows 10 or 11, .NET Framework 4.8, administrator rights to install. In Navisworks 2020 to 2022 the report and workbook have no clash pictures (those versions have no API for them); Export Viewpoints has no pictures in 2020. Excel 2016 or newer, Microsoft 365 or Excel Online for the review workbook. Not for Navisworks Simulate or Freedom. The setup is not code-signed, so Windows SmartScreen may ask you to confirm (More info > Run anyway).",
   "includes": "Setup (.exe) with its SHA-256 checksum, README, terms of use and third-party notices"
  },
  "toolsIntro": "Alongside project delivery I build in-house tools that take repetitive work out of modelling, documentation and coordination: Revit API (C#), Navisworks API and Dynamo (Python), developed with AI assistance (Claude). Released tools are free to use under simple terms of use.",
