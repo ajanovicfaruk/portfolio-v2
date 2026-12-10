@@ -362,14 +362,26 @@
   }
 
   /* ---------- transitions ---------- */
-  var EASE = 'cubic-bezier(.2,.7,.1,1)';
+  /* Transition speeds in milliseconds. To make everything slower or faster at once, change SPEED
+     (1 = as listed, 1.5 = 50% slower, 0.8 = 20% faster). */
+  var SPEED = 1;
+  var T = {
+    grow: 1000,     // clicked tile/card opens out to full screen
+    settle: 1400,   // the big image eases from a slight zoom to rest while it opens
+    shrink: 850,    // Back: the view closes back into its card
+    slide: 700,     // Previous / Next item
+    fade: 600       // other changes (e.g. browser Back to another section)
+  };
+  function ms(k) { return Math.round(T[k] * SPEED); }
+  var EASE = 'cubic-bezier(.65,0,.35,1)';        // slow start, slow end: the movement is easy to follow
+  var EASE_OUT = 'cubic-bezier(.22,.61,.36,1)';
   function insetOf(rect) {
     var b = app.getBoundingClientRect();
     return 'inset(' + Math.max(0, rect.top - b.top) + 'px ' + Math.max(0, b.right - rect.right) + 'px ' + Math.max(0, b.bottom - rect.bottom) + 'px ' + Math.max(0, rect.left - b.left) + 'px round 14px)';
   }
   function finish(anim, old) {
     var done = false, end = function () { if (!done) { done = true; if (old.parentNode) old.remove(); } };
-    anim.finished.then(end, end); setTimeout(end, 900);
+    anim.finished.then(end, end); setTimeout(end, ms('settle') + 200);
   }
   function swapIn(v, kind, prevRoute) {
     // Drop any view still animating out from a fast earlier click
@@ -384,23 +396,25 @@
       if (!target && prevRoute && !prevRoute.item) target = v.querySelector('[data-id="' + prevRoute.section + '"]');
       if (target) {
         target.scrollIntoView({ block: 'nearest' });
-        var a = old.animate([{ clipPath: 'inset(0px 0px 0px 0px round 0px)', opacity: 1 }, { clipPath: insetOf(target.getBoundingClientRect()), opacity: .3 }], { duration: 420, easing: EASE, fill: 'forwards' });
+        var a = old.animate([{ clipPath: 'inset(0px 0px 0px 0px round 0px)', opacity: 1 }, { clipPath: insetOf(target.getBoundingClientRect()), opacity: .3 }], { duration: ms('shrink'), easing: EASE, fill: 'forwards' });
         finish(a, old);
-      } else finish(old.animate([{ opacity: 1, transform: 'scale(1)' }, { opacity: 0, transform: 'scale(.97)' }], { duration: 260, easing: 'ease-in', fill: 'forwards' }), old);
+      } else finish(old.animate([{ opacity: 1, transform: 'scale(1)' }, { opacity: 0, transform: 'scale(.97)' }], { duration: ms('fade'), easing: EASE, fill: 'forwards' }), old);
       return;
     }
     app.appendChild(v);
     var anim;
     if (kind === 'grow' && pending.rect) {
-      anim = v.animate([{ clipPath: insetOf(pending.rect) }, { clipPath: 'inset(0px 0px 0px 0px round 0px)' }], { duration: 480, easing: EASE });
+      anim = v.animate([{ clipPath: insetOf(pending.rect) }, { clipPath: 'inset(0px 0px 0px 0px round 0px)' }], { duration: ms('grow'), easing: EASE });
+      // the page behind steps back and dims while the new view opens over it
+      old.animate([{ opacity: 1, transform: 'scale(1)' }, { opacity: .35, transform: 'scale(.985)' }], { duration: ms('grow'), easing: EASE, fill: 'forwards' });
       var img = v.querySelector('.stage__img, .tile img');
-      if (img) img.animate([{ transform: 'scale(1.06)' }, { transform: 'scale(1)' }], { duration: 600, easing: EASE });
+      if (img) img.animate([{ transform: 'scale(1.08)' }, { transform: 'scale(1)' }], { duration: ms('settle'), easing: EASE_OUT });
     } else if (kind === 'slide') {
       var d = pending.dir || 1;
-      anim = v.animate([{ opacity: 0, transform: 'translateX(' + (40 * d) + 'px)' }, { opacity: 1, transform: 'none' }], { duration: 340, easing: EASE });
-      old.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: 'translateX(' + (-40 * d) + 'px)' }], { duration: 340, easing: EASE, fill: 'forwards' });
+      anim = v.animate([{ opacity: 0, transform: 'translateX(' + (40 * d) + 'px)' }, { opacity: 1, transform: 'none' }], { duration: ms('slide'), easing: EASE });
+      old.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: 'translateX(' + (-40 * d) + 'px)' }], { duration: ms('slide'), easing: EASE, fill: 'forwards' });
     } else {
-      anim = v.animate([{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }], { duration: 300, easing: EASE });
+      anim = v.animate([{ opacity: 0, transform: 'translateY(14px)' }, { opacity: 1, transform: 'none' }], { duration: ms('fade'), easing: EASE_OUT });
     }
     finish(anim, old);
   }
@@ -413,7 +427,7 @@
     var focusKey = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.key : null;
     var kind = 'none';
     if (prev) {
-      var fresh = pending.rect && Date.now() - pending.at < 1200;
+      var fresh = pending.rect && Date.now() - pending.at < 1500;
       var same = prev.section === r.section && prev.item === r.item;
       if (r.depth < prev.depth) kind = 'shrink';
       else if (same) kind = 'none';                                   // tab or filter change: content only
