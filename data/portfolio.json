@@ -1636,8 +1636,8 @@
    ],
    "images": [
     {
-     "src": "assets/img/revit-bimtools-ribbon.webp",
-     "alt": "The Faruk BIM Tools tab in Revit: Quantities (BOQ), Schedules (Export / Import), Openings (Wall Penetrations, Load Opening Family), Sync (Faruk Syncinator, Sync + Publish Latest, Sync + Publish Without Links) and Bridge"
+     "src": "assets/img/revit-bimtools-ribbon-v16.webp",
+     "alt": "The Faruk BIM Tools tab in Revit: Quantities (BOQ), Schedules (Export / Import), Openings (Wall Penetrations, Load Opening Family), Topography (Insert CAD, CAD to Floor, Trim Floor, Slab Edges), Sync (Faruk Syncinator, Sync + Publish Latest, Sync + Publish Without Links) and Bridge"
     },
     {
      "src": "assets/img/boq-item-1.webp",
