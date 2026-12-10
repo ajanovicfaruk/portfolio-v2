@@ -243,7 +243,7 @@
         t.scriptsPrivate.items.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></section>' : '') + '</div></div>';
     }
     else if (tab === 'download') body = '<h2>' + esc(dl.name || t.name) + (dl.version ? ' · v' + esc(dl.version) : '') + '</h2>' +
-      (t.download === 'revit' ? '<p class="muted">One installer for all five tools; in setup you tick which ones you want.</p>' : bundleOf(t) ? '<p class="muted">This tool comes in one installer with the other ' + esc(t.platform) + ' tools of Faruk BIM Tools.</p>' : '') + termsBox() +
+      (t.download === 'revit' ? '<p class="muted">One installer for all six tools; in setup you tick which ones you want.</p>' : bundleOf(t) ? '<p class="muted">This tool comes in one installer with the other ' + esc(t.platform) + ' tools of Faruk BIM Tools.</p>' : '') + termsBox() +
       '<p><a class="btn dl-btn" aria-disabled="true" data-file="' + esc(dl.file) + '" role="link">Download (' + esc(dl.size) + ')</a></p>' +
       '<dl class="spec"><dt>Requirements</dt><dd>' + esc(dl.req) + '</dd><dt>Includes</dt><dd>' + esc(dl.includes) + '</dd></dl>';
     else body = '<dl class="spec"><dt>Problem</dt><dd>' + esc(t.problem) + '</dd><dt>What it does</dt><dd>' + esc(t.what) + '</dd><dt>Impact</dt><dd>' + esc(t.impact) + '</dd></dl>' +

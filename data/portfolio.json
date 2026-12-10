@@ -1616,20 +1616,21 @@
   {
    "id": "revit-bim-tools",
    "name": "Faruk BIM Tools for Revit",
-   "short": "One Revit add-in: BOQ, Schedules, Wall Penetrations, Sync & Publish, Script Bridge",
+   "short": "One Revit add-in: BOQ, Schedules, Wall Penetrations, Topography, Sync & Publish, Script Bridge",
    "platform": "Revit",
    "tech": "C# · Revit API · IronPython 3.4",
    "status": "available",
-   "problem": "Everyday Revit routines (quantities for the BOQ, bulk data edits, openings for MEP services, syncing and publishing cloud models) are slow and repetitive, and each one used to be a separate script or add-in.",
-   "what": "One ribbon tab with five tools, and setup lets you tick which ones you want. BOQ: quantities and BOQ codes from the model, straight to Excel. Schedules: export a schedule to Excel, edit it, import only the changes back. Wall Penetrations: openings where linked MEP services cross your walls, with its own opening family. Sync: Faruk Syncinator 6000 (Sync + Relinquish All Mine in one click) and Sync + Publish Latest for ACC cloud models. Bridge: lets scripts and AI assistants work inside Revit.",
+   "problem": "Everyday Revit routines (quantities for the BOQ, bulk data edits, openings for MEP services, site floors from civil surfaces, syncing and publishing cloud models) are slow and repetitive, and each one used to be a separate script or add-in.",
+   "what": "One ribbon tab with six tools, and setup lets you tick which ones you want. BOQ: quantities and BOQ codes from the model, straight to Excel. Schedules: export a schedule to Excel, edit it, import only the changes back. Wall Penetrations: openings where linked MEP services cross your walls, with its own opening family. Topography: link a CAD file and turn a Civil 3D surface into a shaped Revit floor, trim floors and add slab edges. Sync: Faruk Syncinator 6000 (Sync + Relinquish All Mine in one click) and Sync + Publish Latest for ACC cloud models. Bridge: lets scripts and AI assistants work inside Revit.",
    "impact": "Several hours saved per issue cycle. The Syncinator alone is in daily use across a 50-person practice: one click instead of a multi-step routine.",
-   "detail": "BOQ writes Area, Volume, Length or 1 per item by each element's unit, assigns every family type to a BOQ system and code, and exports a workbook with a summary and one sheet per system. Schedule Import writes only the cells changed since the export, after a preview, in one undo step. Wall Penetrations sizes each opening to the service plus insulation and your clearance, shares one opening between close services, never doubles an existing one, and logs everything to Excel. Sync + Publish asks Autodesk's cloud to publish, so Revit is free straight away. The Script Bridge is off by default, listens on this PC only (127.0.0.1) and needs a private token. Everything runs on your PC; nothing is sent anywhere except the Publish request to Autodesk.",
+   "detail": "BOQ writes Area, Volume, Length or 1 per item by each element's unit, assigns every family type to a BOQ system and code, and exports a workbook with a summary and one sheet per system. Schedule Import writes only the cells changed since the export, after a preview, in one undo step. Wall Penetrations sizes each opening to the service plus insulation and your clearance, shares one opening between close services, never doubles an existing one, and logs everything to Excel. CAD to Floor makes one floor whose surface follows the CAD surface exactly; Slab Edges adds real slab edges on level edges and a matching adaptive curb on sloped ones, where Revit allows no slab edge. Sync + Publish asks Autodesk's cloud to publish, so Revit is free straight away. The Script Bridge is off by default, listens on this PC only (127.0.0.1) and needs a private token. Everything runs on your PC; nothing is sent anywhere except the Publish request to Autodesk.",
    "steps": [
     "Close Revit and run the setup (administrator rights). Accept the terms, tick your Revit versions (2023 to 2026) and tick the tools you want under \"Choose your tools\".",
     "Start Revit: everything is on the Faruk BIM Tools tab (first picture). Hover over a button for a description.",
     "Quantities > BOQ: pick categories and the quantity parameter, assign systems in the BOQ_Item window, save the Excel workbook.",
     "Schedules > Export Schedule, edit the blue columns in Excel, then Import Schedule and apply the previewed changes.",
     "Openings > Wall Penetrations: pick the opening family, MEP links, categories, clearance per service and wall types, then Place Openings.",
+    "Topography > Insert CAD to link the civil drawing, then CAD to Floor: tick the surface layer(s), pick Floor Type and Level. Trim Floor and Slab Edges finish the edges.",
     "Sync > Faruk Syncinator 6000: syncs, relinquishes everything you hold and confirms \"Sync complete\". Cloud models: Sync + Publish Latest.",
     "Bridge > Bridge OFF: switch it on for this session or every start, only when you use such a tool."
    ],
@@ -2332,10 +2333,10 @@
  },
  "revitBundle": {
   "name": "Faruk BIM Tools (Revit)",
-  "version": "1.5.2",
-  "file": "assets/downloads/FarukBIMToolsRevit_v1.5.2.zip",
+  "version": "1.6.0",
+  "file": "assets/downloads/FarukBIMToolsRevit_v1.6.0.zip",
   "size": "22 MB",
-  "req": "Revit 2023, 2024, 2025 or 2026 (64-bit), Windows 10 or 11, administrator rights to install. In setup you tick which tools you want (Sync, BOQ, Schedules, Openings, Script Bridge). The setup is not code-signed: Windows SmartScreen may ask you to confirm (More info > Run anyway), and Revit asks once about an unsigned add-in (choose Always Load).",
+  "req": "Revit 2023, 2024, 2025 or 2026 (64-bit), Windows 10 or 11, administrator rights to install. In setup you tick which tools you want (BOQ, Schedules, Openings, Topography, Sync, Script Bridge). The setup is not code-signed: Windows SmartScreen may ask you to confirm (More info > Run anyway), and Revit asks once about an unsigned add-in (choose Always Load).",
   "includes": "Setup (.exe) with its SHA-256 checksum, README with a user guide for every tool, terms of use and third-party notices"
  }
 }
