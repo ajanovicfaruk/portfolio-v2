@@ -218,7 +218,7 @@
       '<label><input type="checkbox" class="terms__check"><span>I have read and agree to the full <a href="terms.html" target="_blank" rel="noopener">terms of use</a>.</span></label></div>';
   }
   function tool(r) {
-    var t = byId(D.tools, r.item);
+    var t = byId(D.tools, r.item) || (/^(syncinator|boq|schedules|openings|bridge)$/.test(r.item) ? byId(D.tools, 'revit-bim-tools') : null);
     if (!t) return notFound();
     var dl = bundleOf(t) || t.download;
     var tabs = [{ id: 'overview', label: 'Overview' }];
@@ -228,7 +228,6 @@
     if (dl) tabs.push({ id: 'download', label: 'Download' });
     var tab = tabs.some(function (x) { return x.id === r.tab; }) ? r.tab : 'overview';
     var images = t.images.map(function (im) { return { src: im.src, alt: im.alt, contain: true }; });
-    if (tab !== 'screens') images = images.slice(0, 1);
     var body = '', stageList = '';
     if (tab === 'how') body = '<h2>How it works</h2><ol>' + t.steps.map(function (s) { return '<li>' + fmt(s) + '</li>'; }).join('') + '</ol>';
     else if (tab === 'scripts') {
@@ -244,7 +243,7 @@
         t.scriptsPrivate.items.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></section>' : '') + '</div></div>';
     }
     else if (tab === 'download') body = '<h2>' + esc(dl.name || t.name) + (dl.version ? ' · v' + esc(dl.version) : '') + '</h2>' +
-      (bundleOf(t) ? '<p class="muted">This tool comes in one installer with the other ' + esc(t.platform) + ' tools of Faruk BIM Tools' + (t.download === 'revit' ? '; in setup you tick which tools you want' : '') + '.</p>' : '') + termsBox() +
+      (t.download === 'revit' ? '<p class="muted">One installer for all five tools; in setup you tick which ones you want.</p>' : bundleOf(t) ? '<p class="muted">This tool comes in one installer with the other ' + esc(t.platform) + ' tools of Faruk BIM Tools.</p>' : '') + termsBox() +
       '<p><a class="btn dl-btn" aria-disabled="true" data-file="' + esc(dl.file) + '" role="link">Download (' + esc(dl.size) + ')</a></p>' +
       '<dl class="spec"><dt>Requirements</dt><dd>' + esc(dl.req) + '</dd><dt>Includes</dt><dd>' + esc(dl.includes) + '</dd></dl>';
     else body = '<dl class="spec"><dt>Problem</dt><dd>' + esc(t.problem) + '</dd><dt>What it does</dt><dd>' + esc(t.what) + '</dd><dt>Impact</dt><dd>' + esc(t.impact) + '</dd></dl>' +

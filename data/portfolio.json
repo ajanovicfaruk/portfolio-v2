@@ -36,7 +36,7 @@
   {
    "id": "tools",
    "label": "BIM Tools & Automation",
-   "preview": "10 tools · 4 free downloads · Revit, Navisworks, Dynamo",
+   "preview": "8 tools · 4 free downloads · Revit, Navisworks, Dynamo",
    "cover": "assets/img/clashreport-excel-summary.webp",
    "coverIsFile": true
   },
@@ -1614,29 +1614,60 @@
  ],
  "tools": [
   {
-   "id": "syncinator",
-   "name": "Faruk Syncinator 6000",
-   "short": "One-button Sync & Relinquish",
+   "id": "revit-bim-tools",
+   "name": "Faruk BIM Tools for Revit",
+   "short": "One Revit add-in: BOQ, Schedules, Wall Penetrations, Sync & Publish, Script Bridge",
    "platform": "Revit",
-   "tech": "C# · Revit API",
+   "tech": "C# · Revit API · IronPython 3.4",
    "status": "available",
-   "problem": "Syncing with Central and releasing worksharing ownership is a repeated, multi-step routine for every user on a workshared model.",
-   "what": "One button on its own ribbon tab: Synchronize with Central, then Relinquish All Mine (borrowed elements, worksets and settings), then a \"Sync complete\" message. If Revit reports a problem, it shows the error and stops.",
-   "impact": "Deployed and in daily use across the 50-person practice at Focus Design Partners: one click instead of a multi-step routine.",
-   "detail": "One button for Synchronize with Central plus Relinquish All Mine. One click syncs with your current sync settings, then hands back all borrowed elements, worksets and settings, and confirms when both are done. If Revit reports a problem (central not reachable, an element owned by someone else), the error is shown and nothing more is done. Works in workshared project files only.",
+   "problem": "Everyday Revit routines (quantities for the BOQ, bulk data edits, openings for MEP services, syncing and publishing cloud models) are slow and repetitive, and each one used to be a separate script or add-in.",
+   "what": "One ribbon tab with five tools, and setup lets you tick which ones you want. BOQ: quantities and BOQ codes from the model, straight to Excel. Schedules: export a schedule to Excel, edit it, import only the changes back. Wall Penetrations: openings where linked MEP services cross your walls, with its own opening family. Sync: Faruk Syncinator 6000 (Sync + Relinquish All Mine in one click) and Sync + Publish Latest for ACC cloud models. Bridge: lets scripts and AI assistants work inside Revit.",
+   "impact": "Several hours saved per issue cycle. The Syncinator alone is in daily use across a 50-person practice: one click instead of a multi-step routine.",
+   "detail": "BOQ writes Area, Volume, Length or 1 per item by each element's unit, assigns every family type to a BOQ system and code, and exports a workbook with a summary and one sheet per system. Schedule Import writes only the cells changed since the export, after a preview, in one undo step. Wall Penetrations sizes each opening to the service plus insulation and your clearance, shares one opening between close services, never doubles an existing one, and logs everything to Excel. Sync + Publish asks Autodesk's cloud to publish, so Revit is free straight away. The Script Bridge is off by default, listens on this PC only (127.0.0.1) and needs a private token. Everything runs on your PC; nothing is sent anywhere except the Publish request to Autodesk.",
    "steps": [
-    "Close Revit and run FarukSyncinator6000_Setup_v1.0.0.exe (administrator rights), accept the terms and tick your Revit versions. If an older Syncinator is installed, setup offers to remove it first.",
-    "Start Revit and choose Always Load if it asks about the unsigned add-in.",
-    "Open a workshared project (central or local). On the Faruk Syncinator 6000 ribbon tab, click the button: it syncs with central, relinquishes everything you hold and shows \"Sync complete\". The button is greyed out in non-workshared files and families."
+    "Close Revit and run the setup (administrator rights). Accept the terms, tick your Revit versions (2023 to 2026) and tick the tools you want under \"Choose your tools\".",
+    "Start Revit: everything is on the Faruk BIM Tools tab (first picture). Hover over a button for a description.",
+    "Quantities > BOQ: pick categories and the quantity parameter, assign systems in the BOQ_Item window, save the Excel workbook.",
+    "Schedules > Export Schedule, edit the blue columns in Excel, then Import Schedule and apply the previewed changes.",
+    "Openings > Wall Penetrations: pick the opening family, MEP links, categories, clearance per service and wall types, then Place Openings.",
+    "Sync > Faruk Syncinator 6000: syncs, relinquishes everything you hold and confirms \"Sync complete\". Cloud models: Sync + Publish Latest.",
+    "Bridge > Bridge OFF: switch it on for this session or every start, only when you use such a tool."
    ],
-   "images": [],
-   "download": {
-    "version": "1.0.0",
-    "file": "assets/downloads/FarukSyncinator6000_v1.0.0.zip",
-    "size": "1.6 MB",
-    "req": "Revit 2023, 2024 or 2026 (64-bit), Windows 10 or 11, administrator rights to install. The setup is not code-signed: Windows SmartScreen may ask you to confirm, and Revit asks once about an unsigned add-in (choose Always Load).",
-    "includes": "Setup (.exe) with its SHA-256 checksum, README, terms of use and third-party notices"
-   }
+   "images": [
+    {
+     "src": "assets/img/revit-bimtools-ribbon.webp",
+     "alt": "The Faruk BIM Tools tab in Revit: Quantities (BOQ), Schedules (Export / Import), Openings (Wall Penetrations, Load Opening Family), Sync (Faruk Syncinator, Sync + Publish Latest, Sync + Publish Without Links) and Bridge"
+    },
+    {
+     "src": "assets/img/boq-item-1.webp",
+     "alt": "BOQ Item window in Revit: facility code and discipline, preset systems per family type, element counts and the new BOQ_Item codes in green (project, family and type names blurred)"
+    },
+    {
+     "src": "assets/img/revit-bimtools-sync-complete.webp",
+     "alt": "Faruk Syncinator 6000: \"Sync complete\" message after synchronising with central and relinquishing all worksets and elements"
+    },
+    {
+     "src": "assets/img/revit-bimtools-bridge-switch.webp",
+     "alt": "Script Bridge: switch on for this Revit session or every time Revit starts; local only, protected by a private token"
+    },
+    {
+     "src": "assets/img/revit-bimtools-bridge-on.webp",
+     "alt": "Script Bridge is on (port 48900) and starts automatically with Revit"
+    },
+    {
+     "src": "assets/img/revit-bimtools-wpo-family.webp",
+     "alt": "Wall Penetrations: choose the opening family; WallOpening comes with Faruk BIM Tools and is loaded when you place"
+    },
+    {
+     "src": "assets/img/revit-bimtools-wpo-categories.webp",
+     "alt": "Wall Penetrations: tick the service categories that need openings"
+    },
+    {
+     "src": "assets/img/revit-bimtools-wpo-clearance.webp",
+     "alt": "Wall Penetrations: clearance around each service, per piping system, written to each opening"
+    }
+   ],
+   "download": "revit"
   },
   {
    "id": "thermalbridge",
@@ -1668,26 +1699,6 @@
     "req": "Revit 2023 to 2026 (64-bit), Windows 10 or 11, administrator rights to install. Beta: tested in Revit 2023; 2024 to 2026 are built from the same code but not yet tested inside Revit. The setup is not code-signed: Windows SmartScreen may ask you to confirm, and Revit asks once about an unsigned add-in (choose Always Load).",
     "includes": "Setup (.exe) with its SHA-256 checksum, README, terms of use and third-party notices"
    }
-  },
-  {
-   "id": "boq",
-   "name": "Faruk BIM Tools: BOQ Item (5D)",
-   "short": "Model types → BOQ systems & codes",
-   "platform": "Revit",
-   "tech": "C# · Revit API · in development",
-   "status": "dev",
-   "problem": "Revit categories don't match the bill of quantities: a ceiling bulkhead modelled as a wall belongs to the ceiling system, and one Revit schedule can't give tiles in m² and columns in m³.",
-   "what": "Assigns each family type to a BOQ system from a preset list, numbers it as FacilityCode.Discipline.BOQ_Code.Sequence and exports the schedule straight to Excel with a summary and the quantities in each item's own unit.",
-   "impact": "Quantities come out of the model already sorted by BOQ system and in the right units, ready for 5D cost work. Already in use while it is being finished.",
-   "detail": "Work in progress, about half done; not yet available to download. Links the Revit model to the bill of quantities. It lists the family types in scope with their element count and model BOQ description, and lets you assign each type to a BOQ system from a preset list (loaded from an Excel system list), so an element counts where it belongs in the BOQ, not where Revit puts it: a ceiling bulkhead modelled as a wall, for example, goes to the ceiling system. It then numbers every type as FacilityCode.Discipline.BOQ_Code.Sequence, with the sequence restarting at 01 in each system; a preview shows the new codes in green before anything changes, and types without a system are left as they are. The schedule exports straight from Revit to Excel with a summary and the quantities in each item's own unit, for example square metres for tiles and cubic metres for columns, which a single Revit schedule cannot mix.",
-   "steps": [],
-   "images": [
-    {
-     "src": "assets/img/boq-item-1.webp",
-     "alt": "BOQ Item window in Revit: facility code and discipline, preset systems per family type, element counts and the new BOQ_Item codes in green (project, family and type names blurred)"
-    }
-   ],
-   "download": null
   },
   {
    "id": "clashreport",
@@ -1807,22 +1818,6 @@
    ],
    "images": [],
    "download": "navis"
-  },
-  {
-   "id": "curtainwall",
-   "name": "Curtain Wall Generator",
-   "short": "Parametric facade families (CPK Airport)",
-   "platform": "Revit",
-   "tech": "Revit plugin · parametric",
-   "status": "internal",
-   "problem": "Setting up curtain walls by hand on repetitive facade bays (CPK Airport, Poland).",
-   "what": "Loads manufacturer mullion profiles and generates the curtain wall family automatically.",
-   "impact": "Cut facade and roof clashes by ~20% and sped up setup on repetitive bays.",
-   "detail": "",
-   "steps": [],
-   "images": [],
-   "download": null,
-   "project": "cpk"
   },
   {
    "id": "dynamo",
@@ -2334,5 +2329,13 @@
   "linkedinLabel": "linkedin.com/in/faruk-ajanovic-a47402177",
   "location": "Doha, Qatar · open to relocation to the UAE",
   "freelance": "Have a repetitive task in Revit or Navisworks? Send a short description of the workflow, the software versions you use and, if possible, a sample file. I'll reply with a proposal and timeline."
+ },
+ "revitBundle": {
+  "name": "Faruk BIM Tools (Revit)",
+  "version": "1.5.2",
+  "file": "assets/downloads/FarukBIMToolsRevit_v1.5.2.zip",
+  "size": "22 MB",
+  "req": "Revit 2023, 2024, 2025 or 2026 (64-bit), Windows 10 or 11, administrator rights to install. In setup you tick which tools you want (Sync, BOQ, Schedules, Openings, Script Bridge). The setup is not code-signed: Windows SmartScreen may ask you to confirm (More info > Run anyway), and Revit asks once about an unsigned add-in (choose Always Load).",
+  "includes": "Setup (.exe) with its SHA-256 checksum, README with a user guide for every tool, terms of use and third-party notices"
  }
 }
