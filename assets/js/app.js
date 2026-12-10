@@ -228,14 +228,20 @@
     var tab = tabs.some(function (x) { return x.id === r.tab; }) ? r.tab : 'overview';
     var images = t.images.map(function (im) { return { src: im.src, alt: im.alt, contain: true }; });
     if (tab !== 'screens') images = images.slice(0, 1);
-    var body = '';
+    var body = '', stageList = '';
     if (tab === 'how') body = '<h2>How it works</h2><ol>' + t.steps.map(function (s) { return '<li>' + fmt(s) + '</li>'; }).join('') + '</ol>';
-    else if (tab === 'scripts') body = t.scripts.map(function (g) {
-        return '<h2 class="scripts__h">' + esc(g.title) + ' · ' + g.items.length + '</h2><dl class="scripts">' +
-          g.items.map(function (it) { return '<dt>' + esc(it.name.replace(/\.(dyn|py)$/, '').replace(/_/g, ' ')) + '</dt><dd>' + esc(it.desc) + '</dd>'; }).join('') + '</dl>';
-      }).join('') + (t.scriptsPrivate ? '<h2 class="scripts__h">' + esc(t.scriptsPrivate.title) + '</h2><ul class="scripts__private">' +
-        t.scriptsPrivate.items.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>' : '') +
-      (dl ? '<p style="margin-top:18px"><a class="btn" href="#/tools/' + t.id + '/download">Download all (' + esc(dl.size) + ')</a></p>' : '');
+    else if (tab === 'scripts') {
+      var nScripts = t.scripts.reduce(function (a, g) { return a + g.items.length; }, 0);
+      body = '<p>' + nScripts + ' scripts in ' + t.scripts.length + ' groups. The full list is <span class="only-wide">on the left</span>' +
+        '<span class="only-narrow">below</span>, each with one line on what it does.</p>' +
+        '<p class="muted">Most run from Dynamo Player with pop-up dialogs, no canvas wiring needed.</p>' +
+        (dl ? '<p style="margin-top:18px"><a class="btn" href="#/tools/' + t.id + '/download">Download all (' + esc(dl.size) + ')</a></p>' : '');
+      stageList = '<div class="slist"><div class="slist__cols">' + t.scripts.map(function (g) {
+        return '<section class="slist__group"><h2>' + esc(g.title) + ' <span>' + g.items.length + '</span></h2><dl>' +
+          g.items.map(function (it) { return '<dt>' + esc(it.name.replace(/\.(dyn|py)$/, '').replace(/_/g, ' ')) + '</dt><dd>' + esc(it.desc) + '</dd>'; }).join('') + '</dl></section>';
+      }).join('') + (t.scriptsPrivate ? '<section class="slist__group slist__group--private"><h2>' + esc(t.scriptsPrivate.title) + '</h2><ul>' +
+        t.scriptsPrivate.items.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></section>' : '') + '</div></div>';
+    }
     else if (tab === 'download') body = '<h2>' + esc(dl.name || t.name) + (dl.version ? ' · v' + esc(dl.version) : '') + '</h2>' +
       (t.download === 'navis' ? '<p class="muted">This tool comes in one installer with the other Navisworks tools.</p>' : '') + termsBox() +
       '<p><a class="btn dl-btn" aria-disabled="true" data-file="' + esc(dl.file) + '" role="link">Download (' + esc(dl.size) + ')</a></p>' +
@@ -243,7 +249,7 @@
     else body = '<dl class="spec"><dt>Problem</dt><dd>' + esc(t.problem) + '</dd><dt>What it does</dt><dd>' + esc(t.what) + '</dd><dt>Impact</dt><dd>' + esc(t.impact) + '</dd></dl>' +
       (t.detail ? '<details><summary>Full description</summary><p>' + esc(t.detail) + '</p></details>' : '') +
       (t.project ? '<p style="margin-top:16px"><a class="link" href="#/projects/' + t.project + '">See the project: ' + esc(byId(D.projects, t.project).title) + ' →</a></p>' : '');
-    var h = '<div class="detail"><div class="stage">' + stageHtml(images, images.length ? '' : t.platform) + '</div>' +
+    var h = '<div class="detail"><div class="stage' + (stageList ? ' stage--list' : '') + '">' + (stageList || stageHtml(images, images.length ? '' : t.platform)) + '</div>' +
       '<div class="panel"><div class="panel__nav">' + back('#/tools', 'All tools') + prevNext(D.tools, t.id, '#/tools/') + '</div>' +
       '<p class="kicker">' + esc(t.platform) + ' · ' + esc(t.tech) + '</p><h1 tabindex="-1">' + esc(t.name) + '</h1>' +
       '<p class="muted">' + esc(t.short) + ' · <span style="color:var(--accent)">' + esc(STATUS[t.status]) + '</span></p>' + body + '</div>' +

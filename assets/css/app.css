@@ -176,12 +176,19 @@ button { font: inherit; color: inherit; }
 .tabs a[aria-current="page"] { background: var(--text); color: var(--bg); font-weight: 600; }
 .tabs .tabs__n { opacity: .6; font-size: 12px; margin-left: 4px; }
 
-/* Dynamo script list */
-.scripts__h { font-size: 15px; margin: 22px 0 8px; color: var(--accent); }
-.scripts { margin: 0; }
-.scripts dt { font-weight: 600; font-size: 14px; margin-top: 10px; }
-.scripts dd { margin: 2px 0 0; font-size: 13.5px; opacity: .8; }
-.scripts__private { padding-left: 18px; font-size: 13.5px; opacity: .8; }
+/* Dynamo script list (shown in the big stage area) */
+.stage--list { overflow: auto; background: radial-gradient(circle at 20% 10%, var(--panel), var(--bg)); }
+.slist { padding: clamp(20px, 3vw, 44px); }
+.slist__cols { columns: 3 300px; column-gap: clamp(24px, 3vw, 44px); }
+.slist__group { break-inside: avoid; margin: 0 0 28px; }
+.slist__group h2 { font-size: 15px; color: var(--accent); margin: 0 0 6px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+.slist__group h2 span { opacity: .6; font-weight: 400; margin-left: 4px; }
+.slist dl { margin: 0; }
+.slist dt { font-weight: 600; font-size: 14px; margin-top: 10px; }
+.slist dd { margin: 2px 0 0; font-size: 13.5px; line-height: 1.45; opacity: .78; }
+.slist__group--private ul { padding-left: 18px; font-size: 13.5px; opacity: .78; }
+.only-narrow { display: none; }
+.only-wide { display: inline; }
 
 /* Download / terms */
 .terms { background: var(--panel); border-radius: 10px; padding: 14px 16px; font-size: 13.5px; margin: 10px 0 16px; }
@@ -260,6 +267,8 @@ button { font: inherit; color: inherit; }
   .intro { padding-top: 6px; }
   .detail { position: static; display: flex; flex-direction: column; min-height: 100%; }
   .stage { height: 56vh; min-height: 280px; flex: 0 0 auto; }
+  .stage--list { height: auto; order: 2; overflow: visible; padding-bottom: 70px; }
+  .only-narrow { display: inline; } .only-wide { display: none; }
   .panel { border-left: 0; overflow: visible; padding-bottom: 80px; }
   .tabs { position: sticky; bottom: 0; order: 3; z-index: 4; }
   .detail .tabs { position: fixed; left: 0; right: 0; bottom: 0; }
